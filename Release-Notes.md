@@ -1,4 +1,4 @@
-**NOTE:** _Links to other pages are only accessible for internal users_
+**NOTE:** Links to other pages are only accessible for internal users
 ***
 
 |Version|Release Date|Release Notes|
