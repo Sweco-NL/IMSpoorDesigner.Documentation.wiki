@@ -1,1 +1,1 @@
-Welcome to the IMSpoorDesigner.Documentation wiki!
+* [Release Notes](https://github.com/Sweco-NL/IMSpoorDesigner.Documentation/wiki/Release-Notes)
