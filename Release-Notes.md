@@ -1,3 +1,5 @@
+**NOTE:** _Links to other pages are only accessible for internal users_
+
 |Version|Release Date|Release Notes|
 |---|---|---|
 |**1.1.0.2**|In Development|Release Expected after 31-01-2022|
