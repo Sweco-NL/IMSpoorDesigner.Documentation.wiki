@@ -4,7 +4,7 @@
 |Version|Release Date|Release Notes|
 |---|---|---|
 |**1.1.0.2**|In Development|Release Expected after 31-01-2022|
-|**1.1.0.1**|Released|Release on 16-12-2021|
+|**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
 ### Version 1.1.0.2
