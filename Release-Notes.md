@@ -29,4 +29,4 @@
 * The layer button inside the MapView was restyled
 
 **Removed Features**
-* _There are no features removed_
+* _There were no features removed_
