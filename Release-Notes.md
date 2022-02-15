@@ -3,11 +3,11 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.0.2**|In Development|Release Expected after 31-01-2022|
+|**1.1.1.0**|Released|Released on 31-01-2022|
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
-### Version 1.1.0.2
+### Version 1.1.1.0
 **Added Features**
 * Project metadata can be adjusted from now on. This could be done by pressing on the "Project Metadata" button in the project tab of the IMSpoorDesigner
 * CES-Markers are now shown on the map when in the IMX
