@@ -3,10 +3,26 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
+|**1.1.1.1**|Upcoming|No Release date|
 |**1.1.1.0**|Released|Released on 31-01-2022|
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+### Version 1.1.1.1
+**Added Features**
+* Added Temporary Shunting Areas and Stop Connections to the TreeView and MapView
+* Added shortcut (F5) for refreshing the MapView
+
+**Improved Features**
+* Improved UI by adding dropdown buttons in the main Ribbon
+* Improved Gradient Markers Export functionality by adding the X, Y and KM Value
+* Icoontjes toegevoegd voor verschillende borden
+* A minor fix for getting the correct KM value was implemented
+
+
+**Removed Features**
+* Removed Changes Report functionality
+
 ### Version 1.1.1.0
 **Added Features**
 * Project metadata can be adjusted from now on. This could be done by pressing on the "Project Metadata" button in the project tab of the IMSpoorDesigner
