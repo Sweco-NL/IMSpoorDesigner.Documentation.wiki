@@ -20,7 +20,7 @@
 **Improved Features**
 * Improved UI by adding dropdown buttons in the main Ribbon
 * Improved Gradient Markers Export functionality by adding the X, Y and KM Value
-* Icoontjes toegevoegd voor verschillende borden
+* Icons were added for multiple missing signs
 * A minor fix for getting the correct KM value was implemented
 
 
