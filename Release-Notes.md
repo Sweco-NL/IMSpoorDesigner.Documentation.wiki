@@ -12,6 +12,10 @@
 **Added Features**
 * Added Temporary Shunting Areas and Stop Connections to the TreeView and MapView
 * Added shortcut (F5) for refreshing the MapView
+* Added Measurement functionality, the user is now able to measure between two points or measure between two TrackAssets. Previous measurements are listed in the Measurement Tab
+* Multiple geographic design functionalities were added to the IMSpoorDesigner sush as: moving a TrackAsset along a track and from or to a track (offset)
+* Added option to export IMX to EsriJson
+
 
 **Improved Features**
 * Improved UI by adding dropdown buttons in the main Ribbon
