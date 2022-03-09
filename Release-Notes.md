@@ -7,6 +7,7 @@
 |**1.1.1.0**|Released|Released on 31-01-2022|
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
+
 ## Release Details
 ### Version 1.1.2.0
 **Added Features**
