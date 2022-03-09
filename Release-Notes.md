@@ -3,7 +3,8 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.2.0**|Upcoming|Release Expected after 09-03-2022|
+|**1.1.3.0**|Not Released|Release Expected after 01-04-2022|
+|**1.1.2.0**|Released|Release on 10-03-2022|
 |**1.1.1.0**|Released|Released on 31-01-2022|
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
@@ -14,16 +15,17 @@
 * Added Temporary Shunting Areas and Stop Connections to the TreeView and MapView
 * Added shortcut (F5) for refreshing the MapView
 * Added Measurement functionality, the user is now able to measure between two points or measure between two TrackAssets. Previous measurements are listed in the Measurement Tab
-* Multiple geographic design functionalities were added to the IMSpoorDesigner sush as: moving a TrackAsset along a track and from or to a track (offset)
+* Multiple geographic design functionalities were added to the IMSpoorDesigner such as: moving a TrackAsset along a track and perpendicular to a track (offset)
+* Multiple selection cycle menu on MAP (for selecting overlaying objects)
+* Show and analyze railconnection references on map
 * Added option to export IMX to EsriJson
-
+* Switch.FoulingPoints are now shown on the map when in the IMX
 
 **Improved Features**
 * Improved UI by adding dropdown buttons in the main Ribbon
 * Improved Gradient Markers Export functionality by adding the X, Y and KM Value
 * Icons were added for multiple missing signs
 * A minor fix for getting the correct KM value was implemented
-
 
 **Removed Features**
 * Removed Changes Report functionality
