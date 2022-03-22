@@ -12,10 +12,11 @@
 ## Release Details
 ### Version 1.1.3.0
 **Added Features**
-* * _There were no features added_
+* Snap mode was added to the IMSpoorDesigner for snapping on object on the map (Press CTRL to activate)
 
 **Improved Features**
 * The inferace for manually generating combined routes was improved and selection by map was added
+* The selection logic is improved. Multiple selection was added 
 
 **Removed Features**
 * _There were no features removed_
