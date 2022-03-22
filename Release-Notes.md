@@ -4,12 +4,22 @@
 |Version|Release Date|Release Notes|
 |---|---|---|
 |**1.1.3.0**|Not Released|Release Expected after 01-04-2022|
-|**1.1.2.0**|Released|Release on 10-03-2022|
+|**1.1.2.0**|Released|Released on 10-03-2022|
 |**1.1.1.0**|Released|Released on 31-01-2022|
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 
 ## Release Details
+### Version 1.1.3.0
+**Added Features**
+* * _There were no features added_
+
+**Improved Features**
+* The inferace for manually generating combined routes was improved and selection by map was added
+
+**Removed Features**
+* _There were no features removed_
+
 ### Version 1.1.2.0
 **Added Features**
 * Added Temporary Shunting Areas and Stop Connections to the TreeView and MapView
