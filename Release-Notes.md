@@ -26,7 +26,7 @@
 * Snap mode was added to the IMSpoorDesigner for snapping on object on the map (Press CTRL to activate)
 * There was added a thirth way of measuring. From a Point to a LineObject. For example: From a signal- to a trackobject
 * There was added a new mode where the user can simply see which specified objects are along a selected route. This mode can be activated in the analyses ribbon
-* There was added a new view where a user can see derived info of an IMX object such as a signal. This mode can be activated in the analyses ribbon
+* There was added a new view where a user can see derived info of an IMX object such as a signal. This mode can be activated in the analyses ribbon. This information can also be exported into an Excel file
 * Fouling Points can now be generated and visualized on the map. This mode can be activated in the design ribbon
 * There was added a sort functionality for the TreeView lists which can be accessed by right clicking on a list in the TreeView
 * The four different types of DepartureTracks can now be visualized on the map. 
