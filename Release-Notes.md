@@ -11,6 +11,15 @@
 
 
 ## Release Details
+### Version 1.1.4.0
+* _There were no features added_  
+
+**Improved Features**
+* _There were no features improved_  
+
+**Removed Features**
+* _There were no features removed_   
+
 ### Version 1.1.3.0
 **Added Features**
 * Snap mode was added to the IMSpoorDesigner for snapping on object on the map (Press CTRL to activate)
@@ -29,7 +38,8 @@
 * The application settings were moved out of the application settings ribbon into a seperate view, which can be accessed by the Main-application-ribbon 
 * There were multiple fixes in the RouteGeneratorModule
 * The functionality to add various values to PropertyViewModels was refactored and now will only be activated when a PropertyViewModel gets opened
-* The 
+* A minor bug was fixed for displaying X & Y coordinates of the current mouseposition
+* The show and hide functionality was improved. The TreeView checkboxes can now be used to toggle an IMX objects visibility.
 
 **Removed Features**
 * The Remove Track/RailConnections functionality was temporary disabled
