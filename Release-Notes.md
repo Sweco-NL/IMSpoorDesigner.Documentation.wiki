@@ -43,6 +43,7 @@
 * The show and hide functionality was improved. The TreeView checkboxes can now be used to toggle an IMX objects visibility.
 * Minor bugfix: TreeView will be disabled when the map is loading in order to prevent from inconsistent information
 * TrackAssets can now be moved with a given value instead of only by dragging the object to the correct position
+* When merging two IMX files the user-area will now be merged as well in order to get the correct KM-value when hovering over the map
 
 **Removed Features**
 * The Remove Track/RailConnections functionality was temporary disabled
