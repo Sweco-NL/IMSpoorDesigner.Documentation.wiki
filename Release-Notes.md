@@ -22,6 +22,7 @@
 
 ### Version 1.1.3.0
 **Added Features**
+* IMX Version 5.0.0 is now supported in the IMSpoorDesigner
 * Snap mode was added to the IMSpoorDesigner for snapping on object on the map (Press CTRL to activate)
 * There was added a thirth way of measuring. From a Point to a LineObject. For example: From a signal- to a trackobject
 * There was added a new mode where the user can simply see which specified objects are along a selected route. This mode can be activated in the analyses ribbon
