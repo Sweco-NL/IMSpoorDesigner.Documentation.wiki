@@ -3,7 +3,8 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.3.0**|Not Released|Release Expected after 01-04-2022|
+|**1.1.4.0**|Not Released|No Expected Release Date|
+|**1.1.3.0**|Released|Released on 11-05-2022|
 |**1.1.2.0**|Released|Released on 10-03-2022|
 |**1.1.1.0**|Released|Released on 31-01-2022|
 |**1.1.0.1**|Released|Released on 16-12-2021|
@@ -13,13 +14,25 @@
 ### Version 1.1.3.0
 **Added Features**
 * Snap mode was added to the IMSpoorDesigner for snapping on object on the map (Press CTRL to activate)
+* There was added a thirth way of measuring. From a Point to a LineObject. For example: From a signal- to a trackobject
+* There was added a new mode where the user can simply see which specified objects are along a selected route. This mode can be activated in the analyses ribbon
+* There was added a new view where a user can see derived info of an IMX object such as a signal. This mode can be activated in the analyses ribbon
+* Fouling Points can now be generated and visualized on the map. This mode can be activated in the design ribbon
+* There was added a sort functionality for the TreeView lists which can be accessed by right clicking on a list in the TreeView
+* The four different types of DepartureTracks can now be visualized on the map. 
 
 **Improved Features**
+* The internal application architecture has been improved
 * The inferace for manually generating combined routes was improved and selection by map was added
 * The selection logic is improved. Multiple selection was added 
+* The Design Actions have been refactored. From now one there is a generic view for each of the design actions where the user can selected the IMX objects to peform design actions on.
+* The application settings were moved out of the application settings ribbon into a seperate view, which can be accessed by the Main-application-ribbon 
+* There were multiple fixes in the RouteGeneratorModule
+* The functionality to add various values to PropertyViewModels was refactored and now will only be activated when a PropertyViewModel gets opened
+* The 
 
 **Removed Features**
-* _There were no features removed_
+* The Remove Track/RailConnections functionality was temporary disabled
 
 ### Version 1.1.2.0
 **Added Features**
