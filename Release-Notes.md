@@ -20,34 +20,54 @@
 **Removed Features**
 * _There were no features removed_   
 
+**NOTE:** Links to other pages are only accessible for internal users
+***
+
+|Version|Release Date|Release Notes|
+|---|---|---|
+|**1.1.4.0**|Not Released|No Expected Release Date|
+|**1.1.3.0**|Released|Released on 11-05-2022|
+|**1.1.2.0**|Released|Released on 10-03-2022|
+|**1.1.1.0**|Released|Released on 31-01-2022|
+|**1.1.0.1**|Released|Released on 16-12-2021|
+
+
+## Release Details
+### Version 1.1.4.0
+* _There were no features added_  
+
+**Improved Features**
+* _There were no features improved_  
+
+**Removed Features**
+* _There were no features removed_   
+
 ### Version 1.1.3.0
 **Added Features**
 * IMX Version 5.0.0 is now supported in the IMSpoorDesigner
-* Snap mode was added to the IMSpoorDesigner for snapping on object on the map (Press CTRL to activate)
-* There was added a thirth way of measuring. From a Point to a LineObject. For example: From a signal- to a trackobject
-* There was added a new mode where the user can simply see which specified objects are along a selected route. This mode can be activated in the analyses ribbon
-* There was added a new view where a user can see derived info of an IMX object such as a signal. This mode can be activated in the analyses ribbon. This information can also be exported into an Excel file
-* Fouling Points can now be generated and visualized on the map. This mode can be activated in the design ribbon
-* There was added a sort functionality for the TreeView lists which can be accessed by right clicking on a list in the TreeView
-* The four different types of DepartureTracks can now be visualized on the map. 
+* Snap mode is added to the IMSpoorDesigner for snapping on object on the map (Press CTRL to activate)
+* A third way of measuring is added. From a Point to a LineObject. For example: From a signal- to a trackobject
+* A usercontrol where the user can simply see which specified objects are along a selected route. This mode can be activated in the analysis ribbon.
+* A new view where a user can see derived info of an IMX object, such as distances from a signal to other related objects. This usercontrol can be activated in the analysis ribbon. The derived info can be exported to Excel
+* Fouling Points (subcomponent of Switches and Crossings, in dutch: VRM= VrijRuimteMerk) can now be generated and visualized on the map. This mode can be activated in the design ribbon
+* Sort functionality for the TreeView lists which can be accessed by right clicking on an item in the TreeView
+* 4 different types of DepartureTracks can now be visualized on the map. 
 
 **Improved Features**
 * The internal application architecture has been improved
-* The inferace for manually generating combined routes was improved and selection by map was added
-* The selection logic is improved. Multiple selection was added 
-* The Design Actions have been refactored. From now one there is a generic view for each of the design actions where the user can selected the IMX objects to peform design actions on.
-* The application settings were moved out of the application settings ribbon into a seperate view, which can be accessed by the Main-application-ribbon 
-* There were multiple fixes in the RouteGeneratorModule
-* The functionality to add various values to PropertyViewModels was refactored and now will only be activated when a PropertyViewModel gets opened
-* A minor bug was fixed for displaying X & Y coordinates of the current mouseposition
-* The show and hide functionality was improved. The TreeView checkboxes can now be used to toggle an IMX objects visibility.
-* Minor bugfix: TreeView will be disabled when the map is loading in order to prevent from inconsistent information
-* TrackAssets can now be moved with a given value instead of only by dragging the object to the correct position
-* When merging two IMX files the user-area will now be merged as well in order to get the correct KM-value when hovering over the map
+* The interface for manually generating combined routes has been improved and selection by map is added
+* The selection logic is improved. Multiple selection is added 
+* The all the functions in the Design Ribbon have been refactored. The new functions are based on a generic separate view where the user can select the IMX objects to peform design actions on, instead of using the Situation Treeview.
+* The application settings are moved out of the application settings ribbon into a seperate view, which can be accessed by 'Settings' command in the Main-application-menu (in the top left corner of the application).
+* There are multiple fixes in the RouteGeneratorModule
+* The functionality to add various values to PropertyViewModels has been refactored and optimized, to increase the perfomance (PropertyViewModel are now lazy loaded when opened)
+* A minor bug was fixed for displaying X & Y coordinates of the current mouseposition while dragging on the map.
+* The show and hide functionality has been improved. The TreeView checkboxes can now be used to toggle an IMX objects visibility, without rebuilding the whole map.
+* Minor bugfix: TreeView will be disabled when the map is loading to prevent from inconsistent information being displayed.
 
 **Removed Features**
 * The Remove Track/RailConnections functionality was temporary disabled
-* The Cache functionality was no longer needed and there for removed
+* The Cache functionality was no longer needed and therefore has been removed
 
 ### Version 1.1.2.0
 **Added Features**
