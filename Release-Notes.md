@@ -42,6 +42,7 @@
 * A minor bug was fixed for displaying X & Y coordinates of the current mouseposition while dragging on the map.
 * The show and hide functionality has been improved. The TreeView checkboxes can now be used to toggle an IMX objects visibility, without rebuilding the whole map.
 * Minor bugfix: TreeView will be disabled when the map is loading to prevent from inconsistent information being displayed.
+* TrackAssets can now be moved with a given value instead of only by dragging the object to the correct position
 
 **Removed Features**
 * The Remove Track/RailConnections functionality was temporary disabled
