@@ -15,7 +15,7 @@
 * _There were no features added_  
 
 **Improved Features**
-* _There were no features improved_  
+* There was fixed a bug for when loading an IMX file. The user is no longer able to change the selected situation when the map is still loading
 
 **Removed Features**
 * _There were no features removed_   
