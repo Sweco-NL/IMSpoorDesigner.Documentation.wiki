@@ -16,6 +16,9 @@
 
 **Improved Features**
 * There was fixed a bug for when loading an IMX file. The user is no longer able to change the selected situation when the map is still loading
+* There were fixed multiple binding issues.
+* The measurement Highlight and Remove buttons are working again
+* There was fixed an issue when loading a Sigma file into the IMSpoorDesigner
 
 **Removed Features**
 * _There were no features removed_   
