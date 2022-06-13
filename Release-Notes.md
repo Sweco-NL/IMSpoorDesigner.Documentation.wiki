@@ -16,7 +16,7 @@
 * _There were no features added_  
 
 **Improved Features**
-* _There were no features improved_  
+* There was fixed an issue with the import settings functionality. DefaultSearchByPuic and DefaultSearchByName will no longer be imported when starting the IMSpoorDesigner
 
 **Removed Features**
 * _There were no features removed_   
@@ -29,6 +29,7 @@
 * There were fixed multiple binding issues.
 * The measurement Highlight and Remove buttons are working again
 * There was fixed an issue when loading a Sigma file into the IMSpoorDesigner
+* There was fixed an issue with the import settings functionality. HighlightSituationChanges will no longer be imported when starting the IMSpoorDesigner
 
 **Removed Features**
 * _There were no features removed_   
