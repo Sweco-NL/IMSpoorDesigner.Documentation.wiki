@@ -3,7 +3,8 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.4.0**|Not Released|No Expected Release Date|
+|**1.1.5.0**|Not Released|No Expected Release Date|
+|**1.1.4.0**|Released|Released on 10-06-2022|
 |**1.1.3.0**|Released|Released on 11-05-2022|
 |**1.1.2.0**|Released|Released on 10-03-2022|
 |**1.1.1.0**|Released|Released on 31-01-2022|
@@ -11,6 +12,15 @@
 
 
 ## Release Details
+### Version 1.1.5.0
+* _There were no features added_  
+
+**Improved Features**
+* _There were no features improved_  
+
+**Removed Features**
+* _There were no features removed_   
+
 ### Version 1.1.4.0
 * _There were no features added_  
 
