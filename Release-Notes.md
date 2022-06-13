@@ -16,7 +16,9 @@
 * _There were no features added_  
 
 **Improved Features**
-* There was fixed an issue with the import settings functionality. DefaultSearchByPuic and DefaultSearchByName will no longer be imported when starting the IMSpoorDesigner
+* There was fixed an issue with the import settings functionality. DefaultSearchByPuic and DefaultSearchByName will no longer be imported when starting the IMSpoorDesigner.
+* PPC Tracks can be generated with all kinds of PointTrackAssets from now on.
+* The binding for SnapSettings was broken and is fixed in this version. Besides the SnapSettings are also located in the general settings menu.
 
 **Removed Features**
 * _There were no features removed_   
