@@ -16,6 +16,7 @@
 ### Version 1.1.6.0
 
 ### Version 1.1.5.0
+**Added Features**
 * _There were no features added_  
 
 **Improved Features**
@@ -25,6 +26,7 @@
 * _There were no features removed_   
 
 ### Version 1.1.4.0
+**Added Features**
 * _There were no features added_  
 
 **Improved Features**
