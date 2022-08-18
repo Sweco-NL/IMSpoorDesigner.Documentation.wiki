@@ -17,13 +17,13 @@
 
 ### Version 1.1.5.0
 **Added Features**
-* _There were no features added_  
+* ... 
 
 **Improved Features**
 * ....
 
 **Removed Features**
-* _There were no features removed_   
+* ...  
 
 ### Version 1.1.4.0
 **Added Features**
