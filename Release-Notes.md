@@ -3,23 +3,23 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.5.0**|Not Released|No Expected Release Date|
+|**1.1.6.0**|In development, not Released|No Expected Release Date|
+|**1.1.5.0**|Released|Released on 17-08-2022|
 |**1.1.4.0**|Released|Released on 10-06-2022|
 |**1.1.3.0**|Released|Released on 11-05-2022|
 |**1.1.2.0**|Released|Released on 10-03-2022|
 |**1.1.1.0**|Released|Released on 31-01-2022|
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
-
 ## Release Details
+
+### Version 1.1.6.0
+
 ### Version 1.1.5.0
 * _There were no features added_  
 
 **Improved Features**
-* There was fixed an issue with the import settings functionality. DefaultSearchByPuic and DefaultSearchByName will no longer be imported when starting the IMSpoorDesigner.
 * PPC Tracks can be generated with all kinds of PointTrackAssets from now on.
-* The binding for SnapSettings was broken and is fixed in this version. Besides the SnapSettings are also located in the general settings menu.
-* The structure of the AfSection was changed in order to be able to add TrackFragments to this object.
 
 **Removed Features**
 * _There were no features removed_   
