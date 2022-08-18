@@ -20,7 +20,7 @@
 * _There were no features added_  
 
 **Improved Features**
-* PPC Tracks can be generated with all kinds of PointTrackAssets from now on.
+* ....
 
 **Removed Features**
 * _There were no features removed_   
