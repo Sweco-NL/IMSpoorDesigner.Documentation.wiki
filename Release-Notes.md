@@ -17,13 +17,20 @@
 
 ### Version 1.1.5.0
 **Added Features**
-* ... 
+* TVP-Tool: From now on it's possible to see all (changed) related PointTrackAssets which belong to selected sections
+* TVP-Tool: Besides it is possible to export the results to excel
+* Signal Aspect Relations can now be visualized in the Analyses ribbon, besides the relations can be filter per signal
+* From now on it is possible to generated TrackFragments for AFSections and visualize them on the map
 
 **Improved Features**
-* ....
+* For UpdateTrackAssets there were added some improvements. From now on the user is able to filter the list of TrackAssets: Within UserArea or Referenced to RailConnection
+* Some of the UI components of the Project-Ribbon were improved
+* The IMSpoorDesigner settings were expanded with extra user defaults for default showing or hiding ProRail reference layers
+* There was fixed a bug which caused an application chrash, when opening the SituationChanges when not generated yet
+* There was fixed an issue with the selection tolerance
 
 **Removed Features**
-* ...  
+* _There were no features removed_ 
 
 ### Version 1.1.4.0
 **Added Features**
