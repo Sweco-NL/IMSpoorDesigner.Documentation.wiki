@@ -21,6 +21,14 @@
 * TVP-Tool: Besides it is possible to export the results to excel
 * Signal Aspect Relations can now be visualized in the Analyses ribbon, besides the relations can be filter per signal
 * From now on it is possible to generated TrackFragments for AFSections and visualize them on the map
+* Derived Info: Create a list of all possibles routes between two Signals.
+* Derived Info: Create a list of all the Signals with their closest Joint (las)
+* Derived Info: Create a list of all the PlatformWalls with their lengths
+* Derived Info: Create a list of all the Signals and their closest baliseGroup
+* Derived Info: Create a list of all SMBs with thier overshoot lengths (doorschietlengtes)
+* Derived Info: If the list is created and you click on a line, the route will be highlighted on the map
+* Derived Info: In the column "notes" of the list you can make notes. They are saved as long as you stay in the current Situation
+* Derived Info: These lists can be exported to Excel
 
 **Improved Features**
 * For UpdateTrackAssets there were added some improvements. From now on the user is able to filter the list of TrackAssets: Within UserArea or Referenced to RailConnection
