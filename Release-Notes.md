@@ -15,6 +15,16 @@
 
 ### Version 1.1.6.0
 
+
+**Added Features**
+* _There were no features added_  
+
+**Updated Features**
+* _There were no features updated_
+
+**Removed Features**
+* _There were no features removed_ 
+
 ### Version 1.1.5.0
 **Added Features**
 * TVP-Tool: From now on it's possible to see all (changed) related PointTrackAssets which belong to selected sections
