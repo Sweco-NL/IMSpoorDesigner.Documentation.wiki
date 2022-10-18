@@ -3,7 +3,8 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.6.0**|In development, not Released|No Expected Release Date|
+|**1.1.7.0**|In development, not Released|No Expected Release Date|
+|**1.1.6.0**|Testing, not Released|Release expected soon|
 |**1.1.5.0**|Released|Released on 17-08-2022|
 |**1.1.4.0**|Released|Released on 10-06-2022|
 |**1.1.3.0**|Released|Released on 11-05-2022|
@@ -13,9 +14,20 @@
 
 ## Release Details
 
+### Version 1.1.7.0
+**Added Features**
+* In the settings menu there was added a new option to open the IMX default in the "new" situation.
+
+**Updated Features**
+* The save-as functionality was improved. From now on when saving as the loaded file information will be updated en further changes will be saved in the "saved-as" file
+* The search meganism of the TreeView was improved. From now on the TreeView will only show matching records when searching. Besides the search text is now situation dependent.
+* The measurement logic was detached from the IMSpoorDesigner and added to the DesignModules. This way the logic is much more reusable.
+ 
+
+**Removed Features**
+* _There were no features removed_ 
+
 ### Version 1.1.6.0
-
-
 **Added Features**
 * _There were no features added_  
 
