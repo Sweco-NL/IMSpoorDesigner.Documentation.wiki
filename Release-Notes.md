@@ -30,6 +30,7 @@
 * GeoPosMarkers were added to the IMSpoorDesigner
 * Multiple DepartureTrack-types were added to the IMSpoorDesigner. These types can be generated and visualised
 * Sofis balises were added to the IMSpoorDesigner
+* The "Purge Refs" functionality was added to the IMSpoorDesigner in order to find invalid references in the IMX
 
 **Updated Features**
 * The save-as functionality was improved. From now on when saving as the loaded file information will be updated en further changes will be saved in the "saved-as" file
