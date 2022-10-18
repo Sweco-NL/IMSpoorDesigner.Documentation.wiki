@@ -16,23 +16,26 @@
 
 ### Version 1.1.7.0
 **Added Features**
-* In the settings menu there was added a new option to open the IMX default in the "new" situation.
+* _There were no features added_  
 
 **Updated Features**
-* The save-as functionality was improved. From now on when saving as the loaded file information will be updated en further changes will be saved in the "saved-as" file
-* The search meganism of the TreeView was improved. From now on the TreeView will only show matching records when searching. Besides the search text is now situation dependent.
-* The measurement logic was detached from the IMSpoorDesigner and added to the DesignModules. This way the logic is much more reusable.
- 
+* _There were no features updated_
 
 **Removed Features**
 * _There were no features removed_ 
 
 ### Version 1.1.6.0
 **Added Features**
-* _There were no features added_  
+* In the settings menu there was added a new option to open the IMX default in the "new" situation.
+* GeoPosMarkers were added to the IMSpoorDesigner
+* Multiple DepartureTrack-types were added to the IMSpoorDesigner. These types can be generated and visualised
+* Sofis balises were added to the IMSpoorDesigner
 
 **Updated Features**
-* _There were no features updated_
+* The save-as functionality was improved. From now on when saving as the loaded file information will be updated en further changes will be saved in the "saved-as" file
+* The search meganism of the TreeView was improved. From now on the TreeView will only show matching records when searching. Besides the search text is now situation dependent.
+* The measurement logic was detached from the IMSpoorDesigner and added to the DesignModules. This way the logic is much more reusable.
+* There was fixed a bug with the ProRail Reference layers
 
 **Removed Features**
 * _There were no features removed_ 
