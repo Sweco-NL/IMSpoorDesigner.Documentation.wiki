@@ -29,10 +29,16 @@
 
 ### Version 1.1.9.0
 **Added Features**
-* _There were no features added_  
+* Section objects sush as PPC Tracks and AxleCounterDetectionSections were added to the design environment
+* A mode manager was added in order to manage different active and inactive modes
+* Symbols for ATBNGBeacon and loops was added  
 
 **Updated Features**
-* _There were no features updated_
+* Multiple symbols were upgraded and updated for the design environement
+* Different features were updated based on the given feedback from the designers
+* BugFix: MainViewModelBase was not implemented correctly
+* Fixed differten null-reference exceptions
+* Fixed issue with missing comma's in differtent exports
 
 **Removed Features**
 * _There were no features removed_ 
