@@ -3,7 +3,7 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.2.0.0**|In development, not Released|No Expected Release Date
+|**1.1.10.0**|In development, not Released|No Expected Release Date
 |**1.1.9.0**|Released|Released on 10-03-2023|
 |**1.1.8.0**|Released|Released on 10-02-2023|
 |**1.1.7.0**|Released|Released on 09-02-2023|
@@ -17,12 +17,42 @@
 
 ## Release Details
 
-### Version 1.1.7.0
+### Version 1.1.10.0
 **Added Features**
 * _There were no features added_  
 
 **Updated Features**
 * _There were no features updated_
+
+**Removed Features**
+* _There were no features removed_ 
+
+### Version 1.1.9.0
+**Added Features**
+* _There were no features added_  
+
+**Updated Features**
+* _There were no features updated_
+
+**Removed Features**
+* _There were no features removed_ 
+
+### Version 1.1.8.0
+**Added Features**
+* _There were no features added_  
+
+**Updated Features**
+* HotFix for symbols was added
+
+**Removed Features**
+* _There were no features removed_ 
+
+### Version 1.1.7.0
+**Added Features**
+* AxleCounterDetectionPoints, InsulatedJoints, SpeedSigns were added to the design-environement
+
+**Updated Features**
+* Various geographic design-tools were upgraded and different bugs were fixed
 
 **Removed Features**
 * _There were no features removed_ 
