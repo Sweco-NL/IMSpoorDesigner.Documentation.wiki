@@ -3,8 +3,11 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.7.0**|In development, not Released|No Expected Release Date|
-|**1.1.6.0**|Testing, not Released|Release expected soon|
+|**1.2.0.0**|In development, not Released|No Expected Release Date
+|**1.1.9.0**|Released|Released on 10-03-2023|
+|**1.1.8.0**|Released|Released on 10-02-2023|
+|**1.1.7.0**|Released|Released on 09-02-2023|
+|**1.1.6.0**|Released|Released on 04-11-2022|
 |**1.1.5.0**|Released|Released on 17-08-2022|
 |**1.1.4.0**|Released|Released on 10-06-2022|
 |**1.1.3.0**|Released|Released on 11-05-2022|
