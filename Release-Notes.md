@@ -24,9 +24,15 @@
 * A schema Service panel is added tot the 'Analysis' Ribbon, providing the required tools for generating a schema of the IMX data
 * Schema Service panel contains the following buttons: Draw reference Line, Draw closed Polyline, Refresh Schema, Toggle Labels, Disable/Enable SchemaView 
 * The IMSpoor.SchemaModule is added to the backend of the application, containing the logic to generate a schema based on the [ProRail SchemaService](https://apim-schema.azure-api.net/v1/swagger/ui#/Schema/schema). 
+* The following new IMX-objects were added to the 'Design New Objects'control to be able to geographical design these objects: AtbVVInstallations + AtbNgInstallations (both including Beacons and Loops), BaliseGroups including ERTMSBaliseGroup extension, (Installation-)Cabinets
+
 
 **Updated Features**
-* _There were no features updated_
+* Propertyview of several IMX ERTMS-objects
+* Updates to handle changes in the IMX 5.0.0 version
+* Routegenerator has been updated for generating SignalingRoutes and CombinedRoutes
+* Importing DGN data (.JSON) handles now DepartureSignals
+* Multiple symbols were upgraded and updated for the design environement
 
 **Removed Features**
 * _There were no features removed_ 
