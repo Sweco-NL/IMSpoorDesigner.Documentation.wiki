@@ -3,7 +3,8 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.10.0**|In development, not Released|No Expected Release Date
+|**1.1.11.0**|In development, not Released|No Expected Release Date
+|**1.1.10.0**|Released|Released on 15-05-2023|
 |**1.1.9.0**|Released|Released on 10-03-2023|
 |**1.1.8.0**|Released|Released on 10-02-2023|
 |**1.1.7.0**|Released|Released on 09-02-2023|
@@ -19,7 +20,15 @@
 
 ### Version 1.1.10.0
 **Added Features**
-* _There were no features added_  
+* The tab schemaview is added to application to display a schematic overview of a selected part of the IMX data
+* A schema Service panel is added tot the 'Analysis' Ribbon, providing the required tools for generating a schema of the IMX data
+* Schema Service tools:
+_Draw reference Line
+_Draw closed Polyline
+_Refresh Schema
+_Toggle Labels
+_Disable/Enable SchemaView 
+* The IMSpoor.SchemaModule is added to the backend of th eapplication, containing the logic to generate a schema based on the ProRail SchemaService to communicate 
 
 **Updated Features**
 * _There were no features updated_
