@@ -22,12 +22,7 @@
 **Added Features**
 * The tab schemaview is added to application to display a schematic overview of a selected part of the IMX data
 * A schema Service panel is added tot the 'Analysis' Ribbon, providing the required tools for generating a schema of the IMX data
-* Schema Service tools:
-_Draw reference Line
-_Draw closed Polyline
-_Refresh Schema
-_Toggle Labels
-_Disable/Enable SchemaView 
+* Schema Service panel contains the following buttons: Draw reference Line, Draw closed Polyline, Refresh Schema, Toggle Labels, Disable/Enable SchemaView 
 * The IMSpoor.SchemaModule is added to the backend of th eapplication, containing the logic to generate a schema based on the [ProRail SchemaService](https://apim-schema.azure-api.net/v1/swagger/ui#/Schema/schema)
 ProRail SchemaService to communicate 
 
