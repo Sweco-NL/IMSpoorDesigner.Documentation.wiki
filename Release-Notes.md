@@ -28,6 +28,7 @@
 
 
 **Updated Features**
+* Several functions were updated related to geographical design (based on user feedback)
 * Propertyview of several IMX ERTMS-objects
 * Updates to handle changes in the IMX 5.0.0 version
 * Routegenerator has been updated for generating SignalingRoutes and CombinedRoutes
