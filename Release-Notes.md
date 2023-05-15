@@ -28,7 +28,8 @@ _Draw closed Polyline
 _Refresh Schema
 _Toggle Labels
 _Disable/Enable SchemaView 
-* The IMSpoor.SchemaModule is added to the backend of th eapplication, containing the logic to generate a schema based on the ProRail SchemaService to communicate 
+* The IMSpoor.SchemaModule is added to the backend of th eapplication, containing the logic to generate a schema based on the [ProRail SchemaService](https://apim-schema.azure-api.net/v1/swagger/ui#/Schema/schema)
+ProRail SchemaService to communicate 
 
 **Updated Features**
 * _There were no features updated_
