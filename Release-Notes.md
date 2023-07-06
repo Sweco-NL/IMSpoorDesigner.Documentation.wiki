@@ -42,6 +42,7 @@
 * The schemaview has been upgraded. The scope of the schema area is much larger because of changing the UserArea into the ContextArea.
 * The actionbuttons for using the schemaview were moved to a new ribbon called 'SchemaService'.
 * When designing new group objects the user is now able to set a negative offset to the previous child.
+* It is now possible to adjust the colors from an PNG image to be able to show Design Objects in a different color
 
 
 ### Version 1.1.10.0
