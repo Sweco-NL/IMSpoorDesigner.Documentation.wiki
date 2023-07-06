@@ -3,7 +3,8 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.11.0**|In development, not Released|No Expected Release Date
+|**1.1.12.0**|In development, not Released|No Expected Release Date
+|**1.1.11.0**|Released|Released on 27-06-2023|
 |**1.1.10.0**|Released|Released on 15-05-2023|
 |**1.1.9.0**|Released|Released on 10-03-2023|
 |**1.1.8.0**|Released|Released on 10-02-2023|
@@ -17,6 +18,31 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 1.1.12.0
+**Added Features**
+* When a user is in DesignMode the application will automatically save a temporary file in case of an application chrash.
+* A user is able to open a temporary saved file from the 'MainRibbon'.
+
+**Updated Features**
+* There are multiple fixes implemented for selection of RailConnections and reference objects when designing.
+* When closing the IMSpoorDesigner there will be checked if there are any open Design Concepts. If so --> The user will get a notification
+
+
+### Version 1.1.11.0
+**Added Features**
+* A user is able to save a schema configurations sush as the reference-line and schema-bounds.
+* A user is able to load a previous saved schema by selecting the schema in the dropdown.
+* A user is able to export a screenshot from the current schemaview.
+* A user is able to geographic design DepartureTracks and DepartureTrackExtensions.
+* A user is able to visualize Lines of Sight for various PointTrackAssets.
+* V-OKB lists can be read by the IMSpoorDesigner which will insert CableCabinets and CableConnections based on the given locations
+
+**Updated Features**
+* The schemaview has been upgraded. The scope of the schema area is much larger because of changing the UserArea into the ContextArea.
+* The actionbuttons for using the schemaview were moved to a new ribbon called 'SchemaService'.
+* When designing new group objects the user is now able to set a negative offset to the previous child.
+
 
 ### Version 1.1.10.0
 **Added Features**
