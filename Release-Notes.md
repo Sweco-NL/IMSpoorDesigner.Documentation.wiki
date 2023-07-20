@@ -3,7 +3,8 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.12.0**|In development, not Released|No Expected Release Date
+|**1.1.13.0**|In development, not Released|No Expected Release Date
+|**1.1.12.0**|Released|Released on 20-07-2023|
 |**1.1.11.0**|Released|Released on 27-06-2023|
 |**1.1.10.0**|Released|Released on 15-05-2023|
 |**1.1.9.0**|Released|Released on 10-03-2023|
@@ -23,10 +24,20 @@
 **Added Features**
 * When a user is in DesignMode the application will automatically save a temporary file in case of an application chrash.
 * A user is able to open a temporary saved file from the 'MainRibbon'.
+* AtbNgLoops were added to the geographic design module
+* AtbVvInstallations were added to the geographic design module
+* RailCoils were added to the mapview
+* For Signals and StopMarkerBoards it is from now on possible to add ReflectorPosts and IlluminatedSigns
+* Automated tests were added to be able to test the geogrphic design functions
+* A copy function is added to be able to copy existing objects into the design module
+* From now on it is possible to remove LineTrackAssets by right clicking on the map
 
 **Updated Features**
 * There are multiple fixes implemented for selection of RailConnections and reference objects when designing.
 * When closing the IMSpoorDesigner there will be checked if there are any open Design Concepts. If so --> The user will get a notification
+* Multiple bugfixes for Verification and export actions
+* Multiple fixes were implemented when selecting a reference RailConnection or ReferenceObject
+
 
 
 ### Version 1.1.11.0
