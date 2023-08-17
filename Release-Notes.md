@@ -3,7 +3,8 @@
 
 |Version|Release Date|Release Notes|
 |---|---|---|
-|**1.1.13.0**|In development, not Released|No Expected Release Date
+|**1.1.14.0**|In development, not Released|No Expected Release Date
+|**1.1.13.0**|Released|Released on 17-08-2023|
 |**1.1.12.0**|Released|Released on 20-07-2023|
 |**1.1.11.0**|Released|Released on 27-06-2023|
 |**1.1.10.0**|Released|Released on 15-05-2023|
@@ -19,6 +20,32 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 1.1.13.0
+**Added Features**
+* The new DFS route module was implemented
+* The PositionInGroup will from now on be filled in for Balises in a BaliseGroup
+* By Default 2 balises will be added in a BaliseGroup with a distance of 3m to the reference object
+* A reference manager will from now on check for referencing objects when removing objects like BaliseGroups
+* It is now possible to edit the properties of a child object in the design new objects flow
+* From now on it is possible to design SpeedChangeMarkers
+* Lines of Sight module was added in order to see Sight lines of a StopMarkerBoard or other signal/sign
+
+**Updated Features**
+* Multiple bugfixes were added in order to make the IMSpoorDesigner more stable in the operation
+* The DerivedInfo tab was adjusted, from now on this module uses the DFS Route module instead of the old route module
+* The labels in the SchemaView were improved drastically and are no longer overleaping
+* WIP: For multiple TrackFragment methods the old route module is replaced by the new DFS route module. The next methods will follow in the upcoming week
+* The selection messages when selecting on the map or in the TreeView are improved so only required messages will be sent out
+* When a selection is made in the TreeView from now on it is possible to directly open the Design-Pop-Up on the map
+* The multiple selection pop-up is also attached to the Design-Pop-Up for in case there are multiple objects underneath the right-click
+* BugFix: The "Infraconfiguratielijst" can now be exported from the IMSpoorDesigner. The application used to chrash when doing this
+* The KM-value when hovering over the map is more accurate from now on
+* A scroller was added to the DesignNewObject tab in order to make all assets visible
+
+**Removed Features**
+* The old RouteModule is now Obsolete and will be replaced by the new DFS route module
+
 
 ### Version 1.1.12.0
 **Added Features**
