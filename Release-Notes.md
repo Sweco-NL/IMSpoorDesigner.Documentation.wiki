@@ -1,7 +1,7 @@
 **NOTE:** Links to other pages are only accessible for internal users
 ***
 
-|Version|Release Date|Release Notes|
+|Version|Release Status|Release Date|
 |---|---|---|
 |**2.0.4.0**|In development, not Released|No Expected Release Date|
 |**2.0.3.0**|Released|Released on 09-11-2023|
