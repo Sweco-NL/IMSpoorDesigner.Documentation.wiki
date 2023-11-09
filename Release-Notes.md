@@ -4,9 +4,9 @@
 |Version|Release Date|Release Notes|
 |---|---|---|
 |**2.0.4.0**|In development, not Released|No Expected Release Date|
-|**2.0.3.0**|Released|09-11-2023|
-|**2.0.2.0**|Candidate version|02-11-2023|
-|**2.0.1.0**|Released|18-10-2023|
+|**2.0.3.0**|Released|Released on 09-11-2023|
+|**2.0.2.0**|Candidate version|Released on 02-11-2023|
+|**2.0.1.0**|Released|Released on 18-10-2023|
 |**2.0.0.0**|Released|Released on 17-08-2023|
 |**1.1.13.0**|Released|Released on 17-08-2023|
 |**1.1.12.0**|Released|Released on 20-07-2023|
