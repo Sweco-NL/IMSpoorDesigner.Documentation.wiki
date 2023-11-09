@@ -5,7 +5,7 @@
 |---|---|---|
 |**2.0.4.0**|In development, not Released|No Expected Release Date|
 |**2.0.3.0**|Released|Released on 09-11-2023|
-|**2.0.2.0**|Candidate version|Released on 02-11-2023|
+|**2.0.2.0**|Candidate version - Not Released|Released on 02-11-2023|
 |**2.0.1.0**|Released as Patch|Released on 18-10-2023|
 |**2.0.0.0**|Released|Released on 17-10-2023|
 |**1.1.13.0**|Released|Released on 17-08-2023|
