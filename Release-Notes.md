@@ -28,10 +28,19 @@
 ### Version 2.0.3.0
 **Added Features**
 * Labels for Tracks and PointTrackAsset were added with a LabelHelper which provides the option to customize the labels
-* 
+* There were added 3 types of BaliseGroups with default configurations (3m, 25m and 200m)
+* The DFS Route-Module was extended with a set op methodes which offer the option to find measures from a given start object as Markers on a possible route. May be usefull when placing Balises
+* The Mathimatical point of a junction will now be shown on the geographic map
+* The search function of the TreeView was extended. From now on it is possible to search for multiple Puics (seperated by ,) at the same time.
 
 **Updated Features**
-* 
+* For StopMarkerBoard the default position is no longer elevated
+* From now on it is possible to track object along a found route with the DFS Route-Module
+* The Perge Invalid refs functionality was extended with more objects to search for invalid refs
+* Multiple selection bugs were fixed so that every object on the map can be selected, also when overleaping
+* When designing BaliseGroups there will be also created an ERTMSSignal reference from now on. When editting an existing group this reference will also be loaded as ReferenceObject
+* For TrainLengthSigns the labels will show the amount of coaches that suits on the platform and if the sign is a single- or a double sign
+* Multiple Bugfixes were implemented for the DFS Route-Module which references to the StartDirection when searching for a route
 
 **Removed Features**
 * 
