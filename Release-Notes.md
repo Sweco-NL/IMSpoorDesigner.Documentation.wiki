@@ -32,6 +32,8 @@
 * The DFS Route-Module was extended with a set op methodes which offer the option to find measures from a given start object as Markers on a possible route. May be usefull when placing Balises
 * The Mathimatical point of a junction will now be shown on the geographic map
 * The search function of the TreeView was extended. From now on it is possible to search for multiple Puics (seperated by ,) at the same time.
+* When removing a BaliseGroup the Reference to the ERTMSSignal will also be removed
+* When removing a Signal the ERTMSSignal will also be removed
 
 **Updated Features**
 * For StopMarkerBoard the default position is no longer elevated
@@ -41,6 +43,9 @@
 * When designing BaliseGroups there will be also created an ERTMSSignal reference from now on. When editting an existing group this reference will also be loaded as ReferenceObject
 * For TrainLengthSigns the labels will show the amount of coaches that suits on the platform and if the sign is a single- or a double sign
 * Multiple Bugfixes were implemented for the DFS Route-Module which references to the StartDirection when searching for a route
+* For Balises the X-position was filled in the for the Z-position. This is now fixed and correctly implemented
+* A bug with the ReferenceLocation when designing new objects was fixed in this version
+* From now on it is also possible to zoom to the TrackContionMarker when no TrackFragments are present
 
 **Removed Features**
 * 
@@ -62,6 +67,7 @@
 
 **Updated Features**
 * Critical bugfixes in the release version due to changes in the MapView
+* A bugfix was implemented for in case there are no DefaultSettings present
 
 **Removed Features**
 * _There were no features removed_ 
@@ -69,9 +75,14 @@
 ### Version 2.0.0.0
 **Added Features**
 * Differtent DerrivedInfo tables are adjusted and added to the set of tables
+* From now on it is possible to rotate the IMX Map to have a better view of the situation
 
 **Updated Features**
 * Multiple bugfixes were implementend for Geographic design
+* The DesignFlow for BaliseGroup Design and editting was refactored and tested
+* The way of creating TrackFragments was refactored and split up into multiple steps
+* DepartureTrack TrackFragments will from now on be generated based on the DemarcationMarkers
+* A bug with adjusting an existing Joint was fixed
 
 **Removed Features**
 * _There were no features removed_ 
