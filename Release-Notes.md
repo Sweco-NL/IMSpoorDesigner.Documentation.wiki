@@ -6,8 +6,8 @@
 |**2.0.4.0**|In development, not Released|No Expected Release Date|
 |**2.0.3.0**|Released|Released on 09-11-2023|
 |**2.0.2.0**|Candidate version|Released on 02-11-2023|
-|**2.0.1.0**|Released|Released on 18-10-2023|
-|**2.0.0.0**|Released|Released on 17-08-2023|
+|**2.0.1.0**|Released as Patch|Released on 18-10-2023|
+|**2.0.0.0**|Released|Released on 17-10-2023|
 |**1.1.13.0**|Released|Released on 17-08-2023|
 |**1.1.12.0**|Released|Released on 20-07-2023|
 |**1.1.11.0**|Released|Released on 27-06-2023|
@@ -24,6 +24,26 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.1.0
+**Added Features**
+* _There were no features added
+
+**Updated Features**
+* Critical bugfixes in the release version due to changes in the MapView
+
+**Removed Features**
+* _There were no features removed_ 
+
+### Version 2.0.0.0
+**Added Features**
+* Differtent DerrivedInfo tables are adjusted and added to the set of tables
+
+**Updated Features**
+* Multiple bugfixes were implementend for Geographic design
+
+**Removed Features**
+* _There were no features removed_ 
 
 ### Version 1.1.13.0
 **Added Features**
