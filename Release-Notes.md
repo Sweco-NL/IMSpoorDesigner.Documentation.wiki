@@ -48,7 +48,7 @@
 * From now on it is also possible to zoom to the TrackContionMarker when no TrackFragments are present
 
 **Removed Features**
-* 
+* _There were no features removed_ 
 
 ### Version 2.0.2.0
 **Added Features**
