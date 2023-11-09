@@ -25,6 +25,28 @@
 
 ## Release Details
 
+### Version 2.0.3.0
+**Added Features**
+* Labels for Tracks and PointTrackAsset were added with a LabelHelper which provides the option to customize the labels
+* 
+
+**Updated Features**
+* 
+
+**Removed Features**
+* 
+
+### Version 2.0.2.0
+**Added Features**
+* _There were no features added
+
+**Updated Features**
+* Restored reference between an Announcement in a Joint and the InstallationRefName of a LevelCrossing the Announcement is for
+* When selecting a single object the PropertyGrid was not updated to the correct object. This bug is fixed in this version
+
+**Removed Features**
+* _There were no features removed_ 
+
 ### Version 2.0.1.0
 **Added Features**
 * _There were no features added
