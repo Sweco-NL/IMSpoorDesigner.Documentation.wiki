@@ -3,9 +3,10 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.4.0**|In development, not Released|No Expected Release Date|
+|**2.0.5.0**|In development, not Released|No Expected Release Date|
+|**2.0.4.0**|Candidate version - Not Released|Pre-Release on 21-11-2023|
 |**2.0.3.0**|Released|Released on 09-11-2023|
-|**2.0.2.0**|Candidate version - Not Released|Released on 02-11-2023|
+|**2.0.2.0**|Candidate version - Not Released|Pre-Release on 02-11-2023|
 |**2.0.1.0**|Released as Patch|Released on 18-10-2023|
 |**2.0.0.0**|Released|Released on 17-10-2023|
 |**1.1.13.0**|Released|Released on 17-08-2023|
@@ -24,6 +25,16 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.4.0
+**Added Features**
+* From now on it is possible to design TrackCircuits in the IMSpoorDesigner
+
+**Updated Features**
+* Critical bugfixes were implemented to prevent the IMSpoorDesigner from closing when an IMX file contains invalid trailing spaces in the coordinates string
+
+**Removed Features**
+* _There were no features removed_ 
 
 ### Version 2.0.3.0
 **Added Features**
