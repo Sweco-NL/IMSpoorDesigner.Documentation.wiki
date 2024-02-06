@@ -27,6 +27,22 @@
 
 ## Release Details
 
+### Version 2.0.5.0
+**Added Features**
+* Generative design was added for designing BaliseGroups on the exact measures
+* WIP: Combining BaliseGroups which have overlapping margins
+* WIP Automatically Relocating wrong placed BaliseGroups
+* Extended Kilometer service in order to get KM locations of IMX objects
+* Geocodes and OperationalPoint will now be drawn on the map
+
+**Updated Features**
+* Bugfixes for reversing RailConnections and MicroLinks
+* Bugfixes: Routes will no longer be drawn twice on the map
+* Minor bugfix for the DFS module in relation to the UsedDirection
+
+**Removed Features**
+* _There were no features removed_ 
+
 ### Version 2.0.4.0
 **Added Features**
 * From now on it is possible to design TrackCircuits in the IMSpoorDesigner
