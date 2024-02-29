@@ -31,7 +31,7 @@
 ### Version 2.0.6.0
 **Added Features**
 * The TreeView is extended with an option to show the amount of Child-objects in a TreeViewListItem. Can be toggled by a button
-* It is possible to combine BaliseGroups by hand (stil Work in Progress)
+* It is possible to combine BaliseGroups by hand (still Work in Progress)
 
 **Updated Features**
 * The margin for a 600m BaliseGroup will be allocated correctly when designing with the Generetive DesignModule
