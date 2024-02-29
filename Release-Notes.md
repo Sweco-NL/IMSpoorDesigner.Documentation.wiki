@@ -28,6 +28,26 @@
 
 ## Release Details
 
+### Version 2.0.6.0
+**Added Features**
+* The TreeView is extended with an option to show the amount of Child-objects in a TreeViewListItem. Can be toggled by a button
+* It is possible to combine BaliseGroups by hand (stil Work in Progress)
+
+**Updated Features**
+* The margin for a 600m BaliseGroup will be allocated correctly when designing with the Generetive DesignModule
+* The name of a BaliseGroup to combine with will be displayed correctly when designing with the Generetive DesignModule
+* A message will be shown when projecting BaliseGroups is not possible due to a to short RailConnection when designing with the Generetive DesignModule
+* The genertive design tool will no longer show multiple BaliseGroup combination options for a single combination
+* The margin with the smallest with will be shown on top when Combining BaliseGroups
+* Labels will no longer be toggled when not needed or triggerd by the user
+* Measurement along track for measuring toward FoulingPoints is fixed
+* From now on there will also be BaliseGroupCombinations shown for a Combination with a 3m and 25m BaliseGroup
+* The direction of a BaliseGroup is now correct when designing with the Generetive DesignModule
+
+**Removed Features**
+* _There were no features removed_ 
+
+
 ### Version 2.0.5.0
 **Added Features**
 * Generative design was added for designing BaliseGroups on the exact measures
