@@ -33,14 +33,25 @@
 **Added Features**
 * From now on it is possible to re-open and rollback BaliseGroupCombination options provided by the Generative BaliseGroup Design Module
 * From now on it is possible to design objects on another RailConnection then the original Reference object is located on
-*
+* Extended the set of BaliseGroups symbols so that it is possible to see which Balises are Switchable and combined
+* The GenerativeBaliseGroupDesign module will now take existing BaliseGroups into account
+* From now on it is possible to manually pick a location for BaliseGroups when combining manually
+* The GenerativeBaliseGroupDesign module will check for invalid projections according the OVS rules
+* Indusis can be added by manual design
 
 **Updated Features**
 * The GenerativeBaliseGroupDesign module was extended with a clickable and detached log window
 * BaliseGroups will from now on always be in the correct direction
 * 3m BaliseGroups will be located on 6m from a SectionDevider if needed according to the OVS while designing BaliseGroups
 * A bug was solved for the "Doorschietlengtes" table. There will only be searched for a FoulingPoint behind the SuperVisedLocation
-
+* When manualy designing BaliseGroups the ErtmsSignal reference will be updated/added again
+* From now on it is possible to measure to MathematicalPoint from both Railconnections of a Junction
+* Call-outs will no longer be shown when measuring
+* Illuminated-sign can be added to an existing Signal again
+* All manually designed will no longer be switchable by default
+* When using the GenerativeBaliseGroupDesign module it is from now on possible to select SuperVisedLocation by polygon selction instead of a boundingbox
+* The GenerativeBaliseGroupDesign module will no longer show dupplicate BaliseGroupCombination proposals
+* Multiple minor DFS RouteModule issues were fixed (Filtering end objects)
 
 **Removed Features**
 * _There were no features removed_ 
