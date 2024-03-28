@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.7.0**|In development, Not Released|No Expected Release Date|
+|**2.0.8.0**|In development, Not Released|No Expected Release Date|
+|**2.0.7.0**|Candidate version - Testing Phase|Pre-Release on 28-03-2024|
 |**2.0.6.0**|Candidate version - Not Released|Pre-Release on 29-02-2024|
 |**2.0.5.0**|Released|Pre-Release on 06-02-2024 - Release on 13-02-2024|
 |**2.0.4.0**|Candidate version - Not Released|Pre-Release on 21-11-2023|
@@ -27,6 +28,22 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.7.0
+**Added Features**
+* From now on it is possible to re-open and rollback BaliseGroupCombination options provided by the Generative BaliseGroup Design Module
+* From now on it is possible to design objects on another RailConnection then the original Reference object is located on
+*
+
+**Updated Features**
+* The GenerativeBaliseGroupDesign module was extended with a clickable and detached log window
+* BaliseGroups will from now on always be in the correct direction
+* 3m BaliseGroups will be located on 6m from a SectionDevider if needed according to the OVS while designing BaliseGroups
+* A bug was solved for the "Doorschietlengtes" table. There will only be searched for a FoulingPoint behind the SuperVisedLocation
+
+
+**Removed Features**
+* _There were no features removed_ 
 
 ### Version 2.0.6.0
 **Added Features**
