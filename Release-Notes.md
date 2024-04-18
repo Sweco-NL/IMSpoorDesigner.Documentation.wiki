@@ -30,6 +30,20 @@
 
 ## Release Details
 
+### Version 2.0.8.0
+**Added Features**
+* From now on it is possible to see the direction of a ErtmsMarker, sush as a CESMarker, visually on the map
+* Development for a BaseObjectGraph was started
+* An entry check for the DFS-RouteModule was added to prevent the module from searching in invalid graphs
+
+**Updated Features**
+* The Signal-Joint and Signal-Signal table of the TableDesigner were updated and mulitple minor bugs were fixed
+* The Core model for AxleCounterSections was adjusted to the new structure of IMX 10.0.0
+* The Core Model for Signaling/Functional-Routes was adjusted to DemarcatedRoute in order to create a matching interface
+
+**Removed Features**
+* _There were no features removed_ 
+
 ### Version 2.0.7.0
 **Added Features**
 * From now on it is possible to re-open and rollback BaliseGroupCombination options provided by the Generative BaliseGroup Design Module
