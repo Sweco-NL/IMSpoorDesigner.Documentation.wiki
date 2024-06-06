@@ -3,7 +3,9 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.9.0**|In development, Not Released|No Expected Release Date|
+|**2.0.9.2**|In development, Not Released|No Expected Release Date|
+|**2.0.9.1**|Candidate version - Not Released|Pre-Release on 06-06-2024|
+|**2.0.9.0**|Candidate version - Not Released|Pre-Release on 11-05-2024|
 |**2.0.8.0**|Released|Released on 18-04-2024|
 |**2.0.7.0**|Candidate version - Not Released|Pre-Release on 28-03-2024|
 |**2.0.6.0**|Candidate version - Not Released|Pre-Release on 29-02-2024|
@@ -29,6 +31,23 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.9.0 & 2.0.9.1
+**Added Features**
+* A Custom TreeView was added in order to display Custom TreeView Setups
+* A visualisation component was added in order to display Balise(Group) content sush as Telegrams & Packets
+* A Variable Explorer was added in order to display and ajust ERTMS Variables of Packets
+* Attributes in the Variable Explorer will be limited by present Range Attributes
+* Packet(Sets) can now be added to the selected Telgram when both of them are selected
+* Packets can be removed from a Telegram using the visual
+
+**Updated Features**
+* The M_DUP value of a Balise can from now on be determined automatically 
+* Lower-placed signals will be visualised again
+* A Measurement bug was fixed (StopMarkerBoard --> AxleCounterDetectionPoint)
+
+**Removed Features**
+* _There were no features removed_ 
 
 ### Version 2.0.8.0
 **Added Features**
