@@ -35,10 +35,21 @@
 
 ### Version 2.0.9.2
 **Added Features**
-*
+* From now on it is possible to visualize multiple BaliseGroups > Balises > Telegrams > Packets at the same time as long as they are equal
+* From now on it is possible to edit the content of multiple BaliseGroups at the same time.
+* From now on it is possible to copy an existing Telegram into a 'In Session' storage to reuse it in other BaliseGroups
+* Invalid values (Outside of the given range) will be visualized with a orange border in the Variable Explorer
+* If a Packet contains invalid values the Visual will display a '!' in the specified package. This will also be visible in the CustomTreeView
+* If a BaliseGroup or Balise is missing it's ErtmsBaliseGroup/EuroBalise or there are dupplicates the CustomTreeView will mark those items orange
+* When editing multiple BaliseGroups there will be shown a message on top of the Visual to alert the user for the impact of changes
 
 **Updated Features**
-*
+* Besides Packages, from now on also entire Telegrams can be removed
+* FoulingPoints will no longer be generated outside of the UserArea
+* The CustomTreeView is extend with an Area scoper which will filter items outside of the present UserArea
+* An extra Telegram can be added to an existing Balise. The Switchable property will be updated automatically
+* Design Windows widows will be closed when the Design-Mode is disabled, they used to stay open
+* The selection in the Telegrams & Packets building factory will be reset after an add or remove operation
 
 **Removed Features**
 * _There were no features removed_ 
