@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.9.2**|In development, Not Released|No Expected Release Date|
+|**2.0.9.3**|In development, Not Released|No Expected Release Date|
+|**2.0.9.2**|Candidate version - Not Released|Pre-Release on 22-07-2024|
 |**2.0.9.1**|Candidate version - Not Released|Pre-Release on 06-06-2024|
 |**2.0.9.0**|Candidate version - Not Released|Pre-Release on 11-05-2024|
 |**2.0.8.0**|Released|Released on 18-04-2024|
@@ -31,6 +32,16 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.9.2
+**Added Features**
+*
+
+**Updated Features**
+*
+
+**Removed Features**
+* _There were no features removed_ 
 
 ### Version 2.0.9.0 & 2.0.9.1
 **Added Features**
