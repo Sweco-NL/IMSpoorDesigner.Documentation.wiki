@@ -42,6 +42,8 @@
 * If a Packet contains invalid values the Visual will display a '!' in the specified package. This will also be visible in the CustomTreeView
 * If a BaliseGroup or Balise is missing it's ErtmsBaliseGroup/EuroBalise or there are dupplicates the CustomTreeView will mark those items orange
 * When editing multiple BaliseGroups there will be shown a message on top of the Visual to alert the user for the impact of changes
+* The first implementation of IMX 12.0.0 was added. Only for testing purposes
+* An Undo-action was added to restore the latest removed Telegram
 
 **Updated Features**
 * Besides Packages, from now on also entire Telegrams can be removed
@@ -50,6 +52,12 @@
 * An extra Telegram can be added to an existing Balise. The Switchable property will be updated automatically
 * Design Windows widows will be closed when the Design-Mode is disabled, they used to stay open
 * The selection in the Telegrams & Packets building factory will be reset after an add or remove operation
+* The name of a Telegram is now visible in the Visual
+* Packets in the Package factory can now have a custom name
+* A Telegram will automatically be added when adding packages to an empty Balise
+* The NID_C value will automatically be filled for packes when added to a Balise
+* The 'Revelidate M-DUP' button was moved to a more logical position
+* Multiple smaller bug-fixes were implemented to improve the stability of the application 
 
 **Removed Features**
 * _There were no features removed_ 
