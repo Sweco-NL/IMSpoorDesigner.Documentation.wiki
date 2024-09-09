@@ -35,7 +35,17 @@
 
 ## Release Details
 
-### Version 2.0.9.2
+### Version 2.0.9.4
+**Added Features**
+* 
+
+**Updated Features**
+* 
+
+**Removed Features**
+* _There were no features removed_ 
+
+### Version 2.0.9.3
 **Added Features**
 * _There were no features added_
 
