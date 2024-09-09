@@ -37,10 +37,10 @@
 
 ### Version 2.0.9.4
 **Added Features**
-* 
+* 1
 
 **Updated Features**
-* 
+* 2
 
 **Removed Features**
 * _There were no features removed_ 
