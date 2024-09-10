@@ -37,10 +37,21 @@
 
 ### Version 2.0.9.4
 **Added Features**
-* 1
+* From now on it is possible to retrieve/download LevelCrossing Flooring in the Import/Export tab. MetaData will be filled according to ProRail's whishes
+* From now on it is possible to use LineTrackAssets in the DFS route module. Later on measurement to LineTrackAssets will be added
+* A FlankSheet module was added to find all possible flanks in a given IMX file
+* A link to the BaliseGroup Placement documentation was added to the BaliseGroupModule
+* Multiple new rules were added in order to validate the IMX data
+* FlattenPacket method was implemented for multiple ERTMS Packets
+* A DummyLineTrack Asset was added to use when measuring or using LineObjects to search a route to
+* A function to calculate the slope between to points was added to the SwecoLibrary
 
 **Updated Features**
-* 2
+* Bugfix for automatic BaliseCombining was implemented so that existing BaliseGroups will be taken into account
+* Bugfix for Geographic design was implemented to prevent from Null-Pointer exceptions
+* The TableDesigner will no longer load all tables when opening an IMX file
+* Multiple minor issue were fixed for Geographic Designing to prevent from data-mistakes
+* Downloading FeatureServer objects is from now on Async
 
 **Removed Features**
 * _There were no features removed_ 
