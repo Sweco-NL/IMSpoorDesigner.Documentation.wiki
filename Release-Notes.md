@@ -42,7 +42,8 @@
 *  _There were no features added_
 
 **Updated Features**
-* An issue with the Telegrams & Packets module was solved. The reference to the same file as the RuleEngine was missing\
+* An issue with the Telegrams & Packets module was solved. The reference to the same file as the RuleEngine was missing
+* An issue with the DFS RouteModule was solved for finding the correct measures to LineTrackAssets
 
 **Removed Features**
 * _There were no features removed_ 
