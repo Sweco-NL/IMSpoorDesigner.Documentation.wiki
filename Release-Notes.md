@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.9.5**|In development, Not Released|No Expected Release Date|
+|**2.0.9.6**|In development, Not Released|No Expected Release Date|
+|**2.0.9.5**|Candidate version - Not Released|Pre-Release on 12-09-2024|
 |**2.0.9.4**|Released|Release on 09-09-2024|
 |**2.0.9.3**|Released as Patch - Not Released|Pre-Release on 23-07-2024|
 |**2.0.9.2**|Candidate version - Not Released|Pre-Release on 22-07-2024|
@@ -34,6 +35,22 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.9.5
+**Added Features**
+* There are 3 rules added to the RuleEngine which check the Validity of ERTMS extension objects and the relations 
+
+**Updated Features**
+* A resource reference bug was solved which caused the IMSpoorDesigner to chrash when using the TableDesigner
+* An issue with not saving the name of a new designed object was solved
+* A null-pointer-exception was solved when designing new BaliseGroups
+* A threading issue was solved when loading MapServices
+* Issues with LineTrackAssets in the DFS RouteModule were solved
+* An issue with importing the LevelCrossing Flooring was solved. RailConnectionInfo will be loaded correctly from now on
+* Some issues in the FlankSheet are fixed. Promille calculations are not 100% valid yet
+
+**Removed Features**
+* _There were no features removed_ 
 
 ### Version 2.0.9.4
 **Added Features**
