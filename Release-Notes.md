@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.9.6**|In development, Not Released|No Expected Release Date|
+|**2.0.9.7**|In development, Not Released|No Expected Release Date|
+|**2.0.9.6**|Candidate version - Not Released|Pre-Release on 12-09-2024|
 |**2.0.9.5**|Candidate version - Not Released|Pre-Release on 12-09-2024|
 |**2.0.9.4**|Released|Release on 09-09-2024|
 |**2.0.9.3**|Released as Patch - Not Released|Pre-Release on 23-07-2024|
@@ -35,6 +36,16 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.9.6
+**Added Features**
+*  _There were no features added_
+
+**Updated Features**
+* An issue with the Telegrams & Packets module was solved. The reference to the same file as the RuleEngine was missing\
+
+**Removed Features**
+* _There were no features removed_ 
 
 ### Version 2.0.9.5
 **Added Features**
