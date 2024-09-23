@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.9.7**|In development, Not Released|No Expected Release Date|
+|**2.0.9.8**|In development, Not Released|No Expected Release Date|
+|**2.0.9.7**|Candidate version - Not Released|Pre-Release on 23-09-2024|
 |**2.0.9.6**|Candidate version - Not Released|Pre-Release on 12-09-2024|
 |**2.0.9.5**|Candidate version - Not Released|Pre-Release on 12-09-2024|
 |**2.0.9.4**|Released|Release on 09-09-2024|
@@ -36,6 +37,26 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.9.7
+**Added Features**
+* An ErtmsRouteModule was added to create ErtmsRoutes en determine the BaliseListRefs
+* An function to determine the BaliseListRefs of an ErtmsSignal was added
+* Measurement to LineTrackAssets was added to the IMSpoorDesigner
+* The DFS RouteModule was extended with logic to find routes to LineTrackAssets
+* A method to combine TrackFragments on the same RailConnection was added
+
+**Updated Features**
+* A bug in the LevelCrossingFlooring module was fixed. All RailConnectionInfo will from now on be correctly imported
+* All functions which were adjusting the BaliseGroupList will no longer also adjust the BaliseListRefs
+* Multiple feedback items for the Flank-Sheet were implemented
+* The SuperVisedLocations and FunctionalRoutes Table of the TableDesigner were extended with references to BaliseListRefs and BaliseGroupLists
+* The measurement module was refactored and cleaned
+* The M_VERSION will from now on be shown in the VariableExplorer
+
+**Removed Features**
+* _There were no features removed_ 
+
 
 ### Version 2.0.9.6
 **Added Features**
