@@ -38,6 +38,17 @@
 
 ## Release Details
 
+### Version 2.0.9.8
+**Added Features**
+* The variables from ModeProfile which belong to an ErtmsSignal were added to the PropertyGrid
+
+**Updated Features**
+* A bug with finding Flanks to Bridges was fixed
+
+
+**Removed Features**
+* _There were no features removed_ 
+
 ### Version 2.0.9.7
 **Added Features**
 * An ErtmsRouteModule was added to create ErtmsRoutes en determine the BaliseListRefs
