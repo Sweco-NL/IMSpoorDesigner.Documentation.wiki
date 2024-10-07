@@ -39,15 +39,33 @@
 
 ## Release Details
 
+### Version 2.0.9.9
+**Added Features**
+* 
+
+**Updated Features**
+*
+
+**Removed Features**
+* _There were no features removed_ 
+
 ### Version 2.0.9.8
 **Added Features**
 * The variables from ModeProfile which belong to an ErtmsSignal were added to the PropertyGrid
+* Sub-Property's of ErtmsPacket should from now on be visible in the VariableExplorer of the Telegrams & Packets module
+* Validation messages were added when retrieving LevelCrossingFlooring from the MapServices. 
+* Validation methods were added to prevent from leading, trailing and double spaces in the IMX file (Not attached in the IMSpoorDesigner yet)
+
 
 **Updated Features**
 * A bug with finding Flanks to Bridges was fixed
 * Fixed a bug in the DFS RouteModule: RouteModule was finding routes to objects on invalid AtMeasures (Behind the start object when the StartObjectDirection was set to relevant). This issue is solved now
 * The name of Bridge Flank situation was adjusted in the output sheet
 * Changes in the BaliseListRefs module for the ErtmsSignal- and ErtmsRouteModule were made according to change request of Hitachi
+* A bug in the FlankModule was fixed. All FlankSituations near LevelCrossings should be detected from now on
+* There will be no longer shown multiple message boxes when selecting no-equal BaliseGroups in the Telegrams & Packets module
+* Rounding values (3 decimals) in the Flank Sheet from now on
+
 
 **Removed Features**
 * _There were no features removed_ 
