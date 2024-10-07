@@ -44,6 +44,7 @@
 
 **Updated Features**
 * A bug with finding Flanks to Bridges was fixed
+* Fixed a bug in the DFS RouteModule: RouteModule was finding routes to objects on invalid AtMeasures (Behind the start object when the StartObjectDirection was set to relevant). This issue is solved now
 
 
 **Removed Features**
