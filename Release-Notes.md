@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.9.8**|In development, Not Released|No Expected Release Date|
+|**2.0.9.9**|In development, Not Released|No Expected Release Date|
+|**2.0.9.8**|Candidate version - Not Released|Pre-Release on 07-10-2024|
 |**2.0.9.7**|Candidate version - Not Released|Pre-Release on 23-09-2024|
 |**2.0.9.6**|Candidate version - Not Released|Pre-Release on 12-09-2024|
 |**2.0.9.5**|Candidate version - Not Released|Pre-Release on 12-09-2024|
@@ -46,7 +47,7 @@
 * A bug with finding Flanks to Bridges was fixed
 * Fixed a bug in the DFS RouteModule: RouteModule was finding routes to objects on invalid AtMeasures (Behind the start object when the StartObjectDirection was set to relevant). This issue is solved now
 * The name of Bridge Flank situation was adjusted in the output sheet
-
+* Changes in the BaliseListRefs module for the ErtmsSignal- and ErtmsRouteModule were made according to change request of Hitachi
 
 **Removed Features**
 * _There were no features removed_ 
