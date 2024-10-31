@@ -42,13 +42,22 @@
 
 ### Version 2.0.10.0
 **Added Features**
-* 
+* A Conditions Module for Telegrams & Packets was added (WIP)
+* A Puic Reference selector was added to the VariableExplorer
+* Enum Values will now be displayed in the VariableExplorer
+* Scripts were added in order to determine the correct BaliseListRefs and BaliseGroupRefs
 
 **Updated Features**
-*
+* A bug was fixed in the DFS RouteModule: RouteModule stopt some search attempts to early when a Junction was an allowed type
+* Multiple Bugs were fixed in the Telegrams & Packets module
+* The Telegrams & Packets module will from now on be shown in a seperate window
+* An issue for switching between situation was solved
+* When opening a IMX file the IMSpoorDesigner will no longer freeze when loading
+* The old RouteModule was removed from the LinesOfSight module
+* The measurement module will use the DFS Module from now on instead of the old way of measuring
 
 **Removed Features**
-* _There were no features removed_ 
+* The Save & Update MetaData button was removed due to issues
 
 ### Version 2.0.9.8
 **Added Features**
