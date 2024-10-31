@@ -55,6 +55,7 @@
 * When opening a IMX file the IMSpoorDesigner will no longer freeze when loading
 * The old RouteModule was removed from the LinesOfSight module
 * The measurement module will use the DFS Module from now on instead of the old way of measuring
+* The new 11.0.0 structure of CES markers was implemented in the TreeView and Map implementation
 
 **Removed Features**
 * The Save & Update MetaData button was removed due to issues
