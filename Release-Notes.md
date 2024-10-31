@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.9.9**|In development, Not Released|No Expected Release Date|
+|**2.0.10.1**|In development, Not Released|No Expected Release Date|
+|**2.0.10.0**|Released|Released on 31-10-2024|
 |**2.0.9.8**|Candidate version - Not Released|Pre-Release on 07-10-2024|
 |**2.0.9.7**|Candidate version - Not Released|Pre-Release on 23-09-2024|
 |**2.0.9.6**|Candidate version - Not Released|Pre-Release on 12-09-2024|
@@ -39,7 +40,7 @@
 
 ## Release Details
 
-### Version 2.0.9.9
+### Version 2.0.10.0
 **Added Features**
 * 
 
