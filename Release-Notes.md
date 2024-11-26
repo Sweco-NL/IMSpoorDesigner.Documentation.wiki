@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**2.0.10.1**|In development, Not Released|No Expected Release Date|
+|**3.0.0.0**|In development, Not Released|No Expected Release Date|
+|**2.0.10.1**|Candidate version - Not Released|Pre-Release on 26-11-2024|
 |**2.0.10.0**|Released|Released on 31-10-2024|
 |**2.0.9.8**|Candidate version - Not Released|Pre-Release on 07-10-2024|
 |**2.0.9.7**|Candidate version - Not Released|Pre-Release on 23-09-2024|
@@ -39,6 +40,33 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 2.0.10.1
+**Added Features**
+* From now on the direction of a TrackAsset will be determined based on the RailConnectionInfo.Direction
+* The variable Explorer of the T&P module can now handle objects and list with sub-items (2 levels)
+* Conditions can now be coppied into session telegrams in the T&P module
+* The T&P custom TreeView will directly open when opening the T&P module
+* The content of BuildingBlocks in the T&P module can from now on be seen in the Variable Explorer
+* A temporary fix was implented for when switching between situations
+* A new Excel module was added to improve the way of exporting Excel sheets
+* TunnelEntries were added to the TreeView
+
+**Updated Features**
+* A Bug was fixed when switching from situation the AirView was nog longer visible
+* The TreeView of the T&P module will no longer collapse when adding items to it or when enabling filters
+* A bug was solved for StopMarkerBoards losing their details when updated with the DesignNewObjects module
+* The clickability of the T&P module visuals was improved
+* The behaviour of the T&P Variable Explorer Ref fields was improved
+* The selected item behaviour of the T&P module was improved
+* The RecentFile manger was prepared for IMX 12.0.0 and will automatically call the correct command
+* An interface issue for ISignalAspect was fixed for versions lower then 5.0.0
+* An issue was fixed in the DFS Route module when searching to Bufferstops
+
+**Removed Features**
+* The Aziumuth Logic was removed from the UpdateTrackAssets module
+* The old Excel Module was removed
+
 
 ### Version 2.0.10.0
 **Added Features**
