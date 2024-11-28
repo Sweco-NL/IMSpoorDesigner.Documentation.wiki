@@ -48,11 +48,14 @@
 * The new 12.0.0 repository was implemented
 
 **Updated Features**
-* All classes and functionality which didn't belong in the TreeViewModule was relocated or removed
+* All classes and functionality which didn't belong in the TreeViewModule were relocated or removed
 * Replaced SituationRepository interface for the new Repository interface
+* The usage of the TreeLibHelper and SituationTreeItemViewModel was reduced
+* The way of selecting items in the TreeView was refactored
 
 **Removed Features**
 * The GroupItem- and ObjectFactory were removed from the TreeViewModule
+* Multiple Unused functions were removed from the codebase
 
 ### Version 2.0.10.1
 **Added Features**
