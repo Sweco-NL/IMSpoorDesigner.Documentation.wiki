@@ -41,6 +41,19 @@
 
 ## Release Details
 
+### Version 3.0.0.0
+**Added Features**
+* A new TreeViewBuilder was attached. This will from now on built any type of TreeView for all IMX versions
+* The saving proces for IMX 12.0.0 was implented including HASH updates
+* The new 12.0.0 repository was implemented
+
+**Updated Features**
+* All classes and functionality which didn't belong in the TreeViewModule was relocated or removed
+* Replaced SituationRepository interface for the new Repository interface
+
+**Removed Features**
+* The GroupItem- and ObjectFactory were removed from the TreeViewModule
+
 ### Version 2.0.10.1
 **Added Features**
 * From now on the direction of a TrackAsset will be determined based on the RailConnectionInfo.Direction
