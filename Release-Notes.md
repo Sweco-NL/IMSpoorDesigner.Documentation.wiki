@@ -56,6 +56,7 @@
 **Removed Features**
 * The GroupItem- and ObjectFactory were removed from the TreeViewModule
 * Multiple Unused functions were removed from the codebase
+* IMX Version 1.2.2 and 1.2.3 are no longer supported by the IMSpoorDesigner and other applications
 
 ### Version 2.0.10.1
 **Added Features**
