@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.0**|In development, Not Released|No Expected Release Date|
+|**3.0.0.1**|In development, Not Released|No Expected Release Date (2025 >)|
+|**3.0.0.0**|Candidate version - Not Released|Pre-Release on 11-12-2024|
 |**2.0.10.1**|Candidate version - Not Released|Pre-Release on 26-11-2024|
 |**2.0.10.0**|Released|Released on 31-10-2024|
 |**2.0.9.8**|Candidate version - Not Released|Pre-Release on 07-10-2024|
@@ -41,6 +42,16 @@
 
 ## Release Details
 
+### Version 3.0.0.1
+**Added Features**
+*
+
+**Updated Features**
+* 
+
+**Removed Features**
+*
+
 ### Version 3.0.0.0
 **Added Features**
 * A new TreeViewBuilder was attached. This will from now on built any type of TreeView for all IMX versions
@@ -62,7 +73,6 @@
 * An extra detail-line was added to the DesignModules to inform the user of which are the allowed object types to select on the map while Desiging new Objects
 * The way of buidling a TreeView for Design-Components was refactored
 * The RemoveRange and AddRange functions were optimized
-
 
 **Removed Features**
 * The GroupItem- and ObjectFactory were removed from the TreeViewModule
