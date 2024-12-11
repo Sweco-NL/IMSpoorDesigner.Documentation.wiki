@@ -61,6 +61,7 @@
 * The Variable Explorer of the T&P module is attached to the main TreeView
 * When using the Variable Explorer, empty strings will now be converted into NULL
 * Extra guidance was added to the MainRibbon to guide the user to which 'save' button to use, based on the open file
+* A Pipeline was added for test automation when new features are merged in to the production or development environement
 
 **Updated Features**
 * All classes and functionality which didn't belong in the TreeViewModule were relocated or removed
