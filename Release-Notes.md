@@ -46,12 +46,23 @@
 * A new TreeViewBuilder was attached. This will from now on built any type of TreeView for all IMX versions
 * The saving proces for IMX 12.0.0 was implented including HASH updates
 * The new 12.0.0 repository was implemented
+* New Guards were added when opening IMX 12.0.0 bundles
+* The Variable Explorer of the T&P module is attached to the main TreeView
+* When using the Variable Explorer, empty strings will now be converted into NULL
+* Extra guidance was added to the MainRibbon to guide the user to which 'save' button to use, based on the open file
 
 **Updated Features**
 * All classes and functionality which didn't belong in the TreeViewModule were relocated or removed
 * Replaced SituationRepository interface for the new Repository interface
 * The usage of the TreeLibHelper and SituationTreeItemViewModel was reduced
 * The way of selecting items in the TreeView was refactored
+* The way of adding and removing object from the repository was refactored
+* Some minor bugs were fixed for the T&P module based on user feeback
+* The MapView architecture was refactored. This refactoring solved multiple small issues when switching between situations
+* An extra detail-line was added to the DesignModules to inform the user of which are the allowed object types to select on the map while Desiging new Objects
+* The way of buidling a TreeView for Design-Components was refactored
+* The RemoveRange and AddRange functions were optimized
+
 
 **Removed Features**
 * The GroupItem- and ObjectFactory were removed from the TreeViewModule
