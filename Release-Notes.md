@@ -47,7 +47,7 @@
 *
 
 **Updated Features**
-* 
+* The Consistency manager was refactored and made 12.0.0 ready
 
 **Removed Features**
 *
