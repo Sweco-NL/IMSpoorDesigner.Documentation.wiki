@@ -49,6 +49,7 @@
 **Updated Features**
 * The Consistency manager was refactored and made 12.0.0 ready
 * The TreeViewList counters were fixed in this version
+* The TreeView visual for Junction was restored to the view before the 12.0.0 implementation
 
 **Removed Features**
 *
