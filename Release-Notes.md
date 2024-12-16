@@ -44,12 +44,16 @@
 
 ### Version 3.0.0.1
 **Added Features**
-*
+* Added new compare logic so that also for 12.0.0 SituationChanges can be determined
+* Added new interface to select the bundle to compare to
+
 
 **Updated Features**
 * The Consistency manager was refactored and made 12.0.0 ready
 * The TreeViewList counters were fixed in this version
 * The TreeView visual for Junction was restored to the view before the 12.0.0 implementation
+* Restored NamedObect PropertyViewModels
+* Adjusted the Main ProjectRibbon
 
 **Removed Features**
 *
