@@ -56,7 +56,7 @@
 * Adjusted the Main ProjectRibbon
 
 **Removed Features**
-*
+* HighlightSituationChanges function has been removed in preperation of the 'Verschilplot-tool' to plot differences between snapshots
 
 ### Version 3.0.0.0
 **Added Features**
