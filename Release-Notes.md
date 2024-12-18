@@ -58,6 +58,7 @@
 * Adjusted the Main ProjectRibbon
 * Restored MetaData for IMX version 12.0.0
 * Adjusted the CoreFileAspect reference check because it is not mandatory
+* Various improvements for 12.0.0 implementation were added
 
 **Removed Features**
 * HighlightSituationChanges function has been removed in preperation of the 'Verschilplot-tool' to plot differences between snapshots
