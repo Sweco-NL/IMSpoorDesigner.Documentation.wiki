@@ -46,7 +46,9 @@
 **Added Features**
 * Added new compare logic so that also for 12.0.0 SituationChanges can be determined
 * Added new interface to select the bundle to compare to
-
+* Added new function to add a DisciplineAspect if not existing yet
+* Added the SituationChanges Concept for IMX 12.0.0
+* Added option to export a 12.0.0 IMX as Zip file (ProjectScripts)
 
 **Updated Features**
 * The Consistency manager was refactored and made 12.0.0 ready
@@ -54,6 +56,8 @@
 * The TreeView visual for Junction was restored to the view before the 12.0.0 implementation
 * Restored NamedObect PropertyViewModels
 * Adjusted the Main ProjectRibbon
+* Restored MetaData for IMX version 12.0.0
+* Adjusted the CoreFileAspect reference check because it is not mandatory
 
 **Removed Features**
 * HighlightSituationChanges function has been removed in preperation of the 'Verschilplot-tool' to plot differences between snapshots
