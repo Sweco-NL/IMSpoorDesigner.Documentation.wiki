@@ -48,7 +48,7 @@
 * Added new interface to select the bundle to compare to
 * Added new function to add a DisciplineAspect if not existing yet
 * Added the SituationChanges Concept for IMX 12.0.0
-* Added option to export a 12.0.0 IMX as Zip file (ProjectScripts)
+* Added option to export a 12.0.0 IMX as Zip file
 
 **Updated Features**
 * The Consistency manager was refactored and made 12.0.0 ready
