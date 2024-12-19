@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.1**|In development, Not Released|No Expected Release Date (2025 >)|
+|**3.0.0.2**|In development, Not Released|No Expected Release Date (2025 >)|
+|**3.0.0.1**|Candidate version - Not Released|Pre-Release on 19-12-2024|
 |**3.0.0.0**|Candidate version - Not Released|Pre-Release on 11-12-2024|
 |**2.0.10.1**|Candidate version - Not Released|Pre-Release on 26-11-2024|
 |**2.0.10.0**|Released|Released on 31-10-2024|
