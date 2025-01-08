@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.2**|In development, Not Released|No Expected Release Date (2025 >)|
+|**3.0.0.3**|In development, Not Released|No Expected Release Date|
+|**3.0.0.2**|Candidate version - Not Released|Pre-Release on 09-01-2025|
 |**3.0.0.1**|Candidate version - Not Released|Pre-Release on 19-12-2024|
 |**3.0.0.0**|Candidate version - Not Released|Pre-Release on 11-12-2024|
 |**2.0.10.1**|Candidate version - Not Released|Pre-Release on 26-11-2024|
@@ -42,6 +43,22 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.2
+**Added Features**
+* Added an automatic XSD validation when the IMSpoorDesigner is unable to open an IMX file. Results will be exported
+* Added logic for IMX 12.0.0 and higher versions: When adding AxleCounterSections and other FragmentObjects the DemarcationMarkers (Inclusive the correct direction) will be automatically generated
+* Added a close button in the VariableExplorer so that the open object can be closed (Cleared) 
+
+**Updated Features**
+* Replaced the last usages of the Azimuth property in the DesignNewObjects module
+* Fixed a bug for 12.0.0: when unable to determine the angle the application will no longer chrash
+* Fixed a bug when designing PPC-Tracks
+* Fixed a bug in the DesignNewObject module: The name of the object was ignored when saving
+* Fixed a bug in the Repository: Unable to find parent objects due to a technical bug. This occurs when removing FoulingPoints
+
+**Removed Features**
+* The GradientMarker - Generate functionality is temporary removed
 
 ### Version 3.0.0.1
 **Added Features**
