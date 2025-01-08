@@ -49,6 +49,7 @@
 * Added an automatic XSD validation when the IMSpoorDesigner is unable to open an IMX file. Results will be exported
 * Added logic for IMX 12.0.0 and higher versions: When adding AxleCounterSections and other FragmentObjects the DemarcationMarkers (Inclusive the correct direction) will be automatically generated
 * Added a close button in the VariableExplorer so that the open object can be closed (Cleared) 
+* Added logic to clone the open Snapshot. The snapshot will be opened afterwards
 
 **Updated Features**
 * Replaced the last usages of the Azimuth property in the DesignNewObjects module
@@ -56,6 +57,8 @@
 * Fixed a bug when designing PPC-Tracks
 * Fixed a bug in the DesignNewObject module: The name of the object was ignored when saving
 * Fixed a bug in the Repository: Unable to find parent objects due to a technical bug. This occurs when removing FoulingPoints
+* Fixed some minor issues for when desiging new AxleCounterDetectionPoints or adjusting them
+* Fixed a bug for when creating new FoulingPoints. From now on they will be directly shown on the map and in the TreeView
 
 **Removed Features**
 * The GradientMarker - Generate functionality is temporary removed
