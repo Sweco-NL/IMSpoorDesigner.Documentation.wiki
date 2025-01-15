@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.3**|In development, Not Released|No Expected Release Date|
+|**3.0.0.4**|In development, Not Released|No Expected Release Date|
+|**3.0.0.3**|Candidate version - Not Released|Pre-Release on 15-01-2025|
 |**3.0.0.2**|Candidate version - Not Released|Pre-Release on 09-01-2025|
 |**3.0.0.1**|Candidate version - Not Released|Pre-Release on 19-12-2024|
 |**3.0.0.0**|Candidate version - Not Released|Pre-Release on 11-12-2024|
@@ -46,6 +47,24 @@
 
 ### Version 3.0.0.2
 **Added Features**
+* The TreeView Search-logic will from now on find objects which has a puic reference to the puic in the search input
+* The export to Zip function will provide feedback after the operation
+* Added base implementation of IMX 13.0.0
+
+
+**Updated Features**
+* Improvements were made for the Label-logic. All types of labels can now be activated separate
+* A bug was solved for 12.0.0 when not being able to open the DesignMode
+* A bug was fixed for when adjusting existing items with the DesignNewObjects module
+* A bug was solved for the CombineBaliseGroups module. 12.0.0 is now supported
+* Adjusted the icon for a recent opened 12.0.0 folder in the RecentFiles
+* When exporting as Zip the users is now able to determine the filename
+
+**Removed Features**
+* Redundend logic for Mode-Management was removed
+
+### Version 3.0.0.2
+**Added Features**
 * Added an automatic XSD validation when the IMSpoorDesigner is unable to open an IMX file. Results will be exported
 * Added logic for IMX 12.0.0 and higher versions: When adding AxleCounterSections and other FragmentObjects the DemarcationMarkers (Inclusive the correct direction) will be automatically generated
 * Added a close button in the VariableExplorer so that the open object can be closed (Cleared) 
@@ -59,6 +78,10 @@
 * Fixed a bug in the Repository: Unable to find parent objects due to a technical bug. This occurs when removing FoulingPoints
 * Fixed some minor issues for when desiging new AxleCounterDetectionPoints or adjusting them
 * Fixed a bug for when creating new FoulingPoints. From now on they will be directly shown on the map and in the TreeView
+* A bug was solved for the Refresh-Map logic which was not executed corectly
+* Multiple issues were solved for the IMX Merge-functions and MergerView
+* A visualisation issue was solved for the Import DGN JSON function
+* A bug in the TreeView was solved when removing objects including references
 
 **Removed Features**
 * The GradientMarker - Generate functionality is temporary removed
