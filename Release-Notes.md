@@ -50,7 +50,8 @@
 * Added a new solver module to solve issues which are found by the TableDesigner - Validation
 * Added function to visualize InterlockingAreas, ErtmsAreas and RbcAreas
 * New logic was implemented for creating TrackFragments for TrackCircuits and AxleCounterSections
-
+* New logic was implemented to find the correct FunctionalRoutes
+* New logic was implemented in order to determine if a RailConnection has Interlocking or not
 
 **Updated Features**
 * Restored the TreeView Sort options to sort the children
@@ -59,6 +60,8 @@
 * A minor bugs was fixed for not expanding the TreeView on search
 * The property grid will from now on be shown by default
 * A Repository bug was solved when adding and removing items from the session
+* When clearing the DesignNewObjects module or finishing a Design the map selection will be cleared
+
 
 **Removed Features**
 * PurgeInvalidRef module was removed
