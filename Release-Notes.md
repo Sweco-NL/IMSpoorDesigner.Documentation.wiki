@@ -47,11 +47,12 @@
 ## Release Details
 ### Version 3.0.0.4
 **Added Features**
-* Added a new solver module to solve issues which are found by the TableDesigner - Validation
+* Added a new solver module to solve issues which are found by the TableDesigner - Validation (TrackFragment Relations)
 * Added function to visualize InterlockingAreas, ErtmsAreas and RbcAreas
 * New logic was implemented for creating TrackFragments for TrackCircuits and AxleCounterSections
 * New logic was implemented to find the correct FunctionalRoutes
 * New logic was implemented in order to determine if a RailConnection has Interlocking or not
+* From now on it is possible to edit items with the DesignNewObject Module from the TableDesigner (Rightclick)
 
 **Updated Features**
 * Restored the TreeView Sort options to sort the children
