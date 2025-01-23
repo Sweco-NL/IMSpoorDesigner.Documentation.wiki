@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.4**|In development, Not Released|No Expected Release Date|
+|**3.0.0.5**|In development, Not Released|No Expected Release Date|
+|**3.0.0.4**|Candidate version - Not Released|Pre-Release on 23-01-2025|
 |**3.0.0.3**|Candidate version - Not Released|Pre-Release on 15-01-2025|
 |**3.0.0.2**|Candidate version - Not Released|Pre-Release on 09-01-2025|
 |**3.0.0.1**|Candidate version - Not Released|Pre-Release on 19-12-2024|
@@ -44,8 +45,25 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+### Version 3.0.0.4
+**Added Features**
+* Added a new solver module to solve issues which are found by the TableDesigner - Validation
+* Added function to visualize InterlockingAreas, ErtmsAreas and RbcAreas
+* New logic was implemented for creating TrackFragments for TrackCircuits and AxleCounterSections
 
-### Version 3.0.0.2
+
+**Updated Features**
+* Restored the TreeView Sort options to sort the children
+* Bugfixes were implemented for the MeasurementModule
+* Some major peformance issues were solved to speed up the IMSpoorDesigner
+* A minor bugs was fixed for not expanding the TreeView on search
+* The property grid will from now on be shown by default
+* A Repository bug was solved when adding and removing items from the session
+
+**Removed Features**
+* PurgeInvalidRef module was removed
+
+### Version 3.0.0.3
 **Added Features**
 * The TreeView Search-logic will from now on find objects which has a puic reference to the puic in the search input
 * The export to Zip function will provide feedback after the operation
