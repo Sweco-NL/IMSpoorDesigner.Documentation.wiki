@@ -53,6 +53,7 @@
 * New logic was implemented to find the correct FunctionalRoutes
 * New logic was implemented in order to determine if a RailConnection has Interlocking or not
 * From now on it is possible to edit items with the DesignNewObject Module from the TableDesigner (Rightclick)
+* WIP: Implementation of logic and visual for a TreeView Comparer
 
 **Updated Features**
 * Restored the TreeView Sort options to sort the children
