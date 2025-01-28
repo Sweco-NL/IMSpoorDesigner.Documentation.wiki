@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.5**|In development, Not Released|No Expected Release Date|
+|**3.0.0.6**|In development, Not Released|No Expected Release Date|
+|**3.0.0.5**|Candidate version - Not Released|Pre-Release on 28-01-2025|
 |**3.0.0.4**|Candidate version - Not Released|Pre-Release on 23-01-2025|
 |**3.0.0.3**|Candidate version - Not Released|Pre-Release on 15-01-2025|
 |**3.0.0.2**|Candidate version - Not Released|Pre-Release on 09-01-2025|
@@ -45,6 +46,16 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+### Version 3.0.0.5
+**Added Features**
+* 
+
+**Updated Features**
+* 
+
+**Removed Features**
+* 
+
 ### Version 3.0.0.4
 **Added Features**
 * Added a new solver module to solve issues which are found by the TableDesigner - Validation (TrackFragment Relations)
