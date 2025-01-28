@@ -48,13 +48,24 @@
 ## Release Details
 ### Version 3.0.0.5
 **Added Features**
-* 
+* New logic was added to the VariableExplorer in order to open sub-level-objects
+* Three extra solvers were added to the Solver-Module
+* A new options was added to load Geodatabase files (Drawings) as DataLayer on the map
+* Logic for a TreeView Comparer was implented and improved
+* Logic for a TreeView Comparer filter was implemented
+* WIP: SVG-icons on the map
+* Added a new state/status column in the TableDesigner Validation/BaseObject tables 
+* The AxleCounterDectectionPoint table was extended with more details
+* Two new Base-Maps were added to the MapView as baselayer
 
 **Updated Features**
-* 
+* A bugfix was implemented in the VariableExplorer to set the correct IsSpecified property
+* Minor peformance improvements were added to the IMSpoorDesigner 
+* A set of new situations was added to the Flanksheet logic
+* Tables will no longer be directly loaded when opening the IMSpoorDesigner
 
 **Removed Features**
-* 
+* No features were removed in this version
 
 ### Version 3.0.0.4
 **Added Features**
