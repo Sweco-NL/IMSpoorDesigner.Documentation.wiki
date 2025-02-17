@@ -64,10 +64,11 @@
 * TrackFragments with a length of 0 will no longer be created
 * The DesignNewObject module for PPC-tracks was updated and some minor bugs were fixed
 * The VariableExplorer will from now on show Attribute and Object descriptions if present 
+* Minor bugfix was implemented for the Metadate factory above 10.0.0
+* An important bugfix was implemented for the creation of new DisciplineAspects when not present
 
 **Removed Features**
 * No features were removed in this version
-
 
 ### Version 3.0.0.5
 **Added Features**
