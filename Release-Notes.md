@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.7**|In development, Not Released|No Expected Release Date|
+|**3.0.0.8**|In development, Not Released|No Expected Release Date|
+|**3.0.0.7**|Candidate version Patch - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.6**|Candidate version - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.5**|Released|Release on 29-01-2025|
 |**3.0.0.4**|Candidate version - Not Released|Pre-Release on 23-01-2025|
@@ -47,6 +48,15 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+### Version 3.0.0.6
+**Added Features**
+* No features were added in this version
+
+**Updated Features**
+* Bugfix for the DFS-RouteModule which fixes issues in all depending modules
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.0.0.6
 **Added Features**
