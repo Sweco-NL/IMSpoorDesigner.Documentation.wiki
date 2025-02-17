@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.6**|In development, Not Released|No Expected Release Date|
+|**3.0.0.7**|In development, Not Released|No Expected Release Date|
+|**3.0.0.6**|Candidate version - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.5**|Released|Release on 29-01-2025|
 |**3.0.0.4**|Candidate version - Not Released|Pre-Release on 23-01-2025|
 |**3.0.0.3**|Candidate version - Not Released|Pre-Release on 15-01-2025|
@@ -46,6 +47,28 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.6
+**Added Features**
+* The SituationChanges Logic will add new or update existing PreviousVersion references for IMX 12.0.0 >
+* Additional fields of the Flanksheet will be filled automatically by the FlankFinderModule
+* From now on it is possible to set a sub-object as root-object in the VariableExplorer (Pin)
+* Some fields of the VariableExplorer will be only available as Readonly input field (Puic, Location etc)
+* The VariableExplorer can now show Delta's when the ComparisonMode is active (Only updated values)
+* DemarcationMarkers will from now on be shown on the map. Besides; Zooming to those markers is possible from the VariableExplorer
+
+**Updated Features**
+* The SituationChanges logic was updated and prepared for IMX 12.0.0 in the IMSpoorDesigner
+* The UI of the VariableExplorer was updated for a more user-friendly design
+* An important bugfix was implemented, the IMSpoorDesigner will no longer chrash when loading an IMX file
+* TrackFragments with a length of 0 will no longer be created
+* The DesignNewObject module for PPC-tracks was updated and some minor bugs were fixed
+* The VariableExplorer will from now on show Attribute and Object descriptions if present 
+
+**Removed Features**
+* No features were removed in this version
+
+
 ### Version 3.0.0.5
 **Added Features**
 * New logic was added to the VariableExplorer in order to open sub-level-objects
