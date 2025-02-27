@@ -69,6 +69,7 @@
 * The DFSRouteModule index functionality was improved looking at the peformance
 * The peformance of the TreeView was improved for when hiding/showing object on the map
 * Some improvements were made in the SituationChanges logic to handle 12.0.0 snapshots
+* A minor issue was solved in the VariableExplorer. Copy from the Puic attribute was not possible
 
 **Removed Features**
 * The TVP-Section tool is temporarly disabled
