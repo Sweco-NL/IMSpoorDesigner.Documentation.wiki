@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.8**|In development, Not Released|No Expected Release Date|
+|**3.0.0.9**|In development, Not Released|No Expected Release Date|
+|**3.0.0.8**|Candidate version - Not Released|Pre-Release on 27-02-2025|
 |**3.0.0.7**|Candidate version Patch - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.6**|Candidate version - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.5**|Released|Release on 29-01-2025|
@@ -48,7 +49,31 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
-### Version 3.0.0.6
+### Version 3.0.0.7
+**Added Features**
+* New functionality for AxleCounterSection-Reference-Directions was added to the analysis ribbon
+* New functionality for SweepCorridor Visualisation was added to the analysis ribbon
+* An extra Remove icon was added to the VariableExplorer to empty String-Values
+* A new way of showing Puic-Reference lists was implemented, including a new zoom function
+* Unhandled exceptions will from now on be handled by a generic Exception catch
+* A new AxleCounterSectionModule was added with a function to generate Reference-Directions for each type of section
+* WIP: A new SweepCorridorModule was added with a function to generate SweepCorridors and SweepMovements for AxleCounterSections
+
+**Updated Features**
+* The Delta values in the VariableExplorer now have the same state color as the change (Created, Updated Deleted)
+* A Bugfix was implemented for removing PPC-Track Demarcations while designing
+* Additional changes were made in the FlankSheet finder based on user feedback
+* A bug was solved in the CombineBaliseGroups functionality
+* The TableDesigner is now able to open the DesingNewObject module on its own
+* Handling of 12.0.0 folders was improved by skipping invalid files to prevent from chrashes
+* The DFSRouteModule index functionality was improved looking at the peformance
+* The peformance of the TreeView was improved for when hiding/showing object on the map
+* Some improvements were made in the SituationChanges logic to handle 12.0.0 snapshots
+
+**Removed Features**
+* The TVP-Section tool is temporarly disabled
+
+### Version 3.0.0.7
 **Added Features**
 * No features were added in this version
 
