@@ -4,7 +4,7 @@
 |Version|Release Status|Release Date|
 |---|---|---|
 |**3.0.0.9**|In development, Not Released|No Expected Release Date|
-|**3.0.0.8**|Candidate version - Not Released|Pre-Release on 27-02-2025|
+|**3.0.0.8**|Released|Pre-Release on 27-02-2025, Release on 06-03-2025|
 |**3.0.0.7**|Candidate version Patch - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.6**|Candidate version - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.5**|Released|Release on 29-01-2025|
