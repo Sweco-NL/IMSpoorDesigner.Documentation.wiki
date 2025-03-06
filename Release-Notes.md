@@ -49,7 +49,7 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
-### Version 3.0.0.7
+### Version 3.0.0.8
 **Added Features**
 * New functionality for AxleCounterSection-Reference-Directions was added to the analysis ribbon
 * New functionality for SweepCorridor Visualisation was added to the analysis ribbon
