@@ -55,19 +55,28 @@
 **Added Features**
 * Difference-Plot tables were added to the IMSpoorDesigner in order to visualise differences
 * Difference-Plot map view was added in order to show objects with a color of the status Created, Updated, Deleted or Unchanged
-
+* New DFS-RouteModule feature was added in order to find routes till the end of the network
+* A new FoulingJunctionModule was added in order to determine the correct Protection-rules
 
 **Updated Features**
+* Breaking: 2D logic was replaced by 3D logic for almost all sub-modules
 * The SignalAspectRelations Visual was upgraded to work with IMX version 12.0.0 
 * Adjustments were made in the FlankFinder to identify more FlankSituations
 * The labels of AxleCounterDetectionPoint will have a background color for better visibility
 * PUIC values can no longer be deleted with the Delete button in the VariableExplorer
 * Adjustments were made to the HASH-ing module in order to produce a correct HASH
+* A bug was fixed when changing between workspaces
+* Names of object in the VariableExplorer will be cutted at a length of 25 characters
+* Major adjustments were made in the ErtmsSignalModule in order to find the Correct BaliseGroups
+* Major adjustments were made in the ErtmsRouteModule in order to find the Correct BaliseGroups
+* Peformance upgrades were implemented for the TableDesigner
+* The logic of the FoulingPoint module was upgraded for DoubleDiamondCrossings
+* Peformance upgrades were implemented for the DFS-RouteModule
+* Some minor bugs in the Difference-Plot logic were implemented
 
 **Removed Features**
 * The old logic for 'Hellingsegmentering' was removed since we have the new tool to generate GradientMarkers
 * The symbol-logic logger was removed since it was no longer complete and used
-
 
 ### Version 3.0.0.8
 **Added Features**
