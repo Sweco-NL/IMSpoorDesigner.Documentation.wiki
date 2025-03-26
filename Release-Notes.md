@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.9**|In development, Not Released|No Expected Release Date|
+|**3.0.0.10**|In development, Not Released|No Expected Release Date|
+|**3.0.0.9**|Candidate version - Not Released|Pre-Release on 26-03-2025|
 |**3.0.0.8**|Released|Pre-Release on 27-02-2025, Release on 06-03-2025|
 |**3.0.0.7**|Candidate version Patch - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.6**|Candidate version - Not Released|Pre-Release on 17-02-2025|
@@ -49,6 +50,25 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.9
+**Added Features**
+* Difference-Plot tables were added to the IMSpoorDesigner in order to visualise differences
+* Difference-Plot map view was added in order to show objects with a color of the status Created, Updated, Deleted or Unchanged
+
+
+**Updated Features**
+* The SignalAspectRelations Visual was upgraded to work with IMX version 12.0.0 
+* Adjustments were made in the FlankFinder to identify more FlankSituations
+* The labels of AxleCounterDetectionPoint will have a background color for better visibility
+* PUIC values can no longer be deleted with the Delete button in the VariableExplorer
+* Adjustments were made to the HASH-ing module in order to produce a correct HASH
+
+**Removed Features**
+* The old logic for 'Hellingsegmentering' was removed since we have the new tool to generate GradientMarkers
+* The symbol-logic logger was removed since it was no longer complete and used
+
+
 ### Version 3.0.0.8
 **Added Features**
 * New functionality for AxleCounterSection-Reference-Directions was added to the analysis ribbon
