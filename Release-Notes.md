@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.10**|In development, Not Released|No Expected Release Date|
+|**3.0.0.11**|In development, Not Released|No Expected Release Date|
+|**3.0.0.10**|Candidate version - Not Released|Pre-Release on 10-04-2025|
 |**3.0.0.9**|Candidate version - Not Released|Pre-Release on 26-03-2025|
 |**3.0.0.8**|Released|Pre-Release on 27-02-2025, Release on 06-03-2025|
 |**3.0.0.7**|Candidate version Patch - Not Released|Pre-Release on 17-02-2025|
@@ -50,6 +51,25 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.10
+**Added Features**
+* Additional fields were filled for the FlankSheet (FlankFinderModule)
+* Reference directions of RailConnection can no be visualised in the Analysis tab
+* WIP: 'Add' functionality for the VariableExplorer
+
+**Updated Features**
+* Some peformance improvements were implemented for the TableDesigner
+* The TableDesigner will now suggest names for when exporting the ComparisonTable
+* The VariableExplorer will from now on display all properties from different ERTMS Packets
+* Input fields from the VariableExplorer will no longer be shorter then needed when ranges are not present
+* Bugfix: The logic for when the IMX contains dupplicate PUICS was restored
+* Bugfix: Some overlapping properties in the VariableExplorer were fixed
+* Bugfix: The Telegrams & Packets logic was using the wrong color to indicate invalid ERTMS Packets
+* Multiple Package implementations were changed for version 12.0.0.
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.0.0.9
 **Added Features**
