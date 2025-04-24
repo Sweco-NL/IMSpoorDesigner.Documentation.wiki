@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.11**|In development, Not Released|No Expected Release Date|
+|**3.0.0.12**|In development, Not Released|No Expected Release Date|
+|**3.0.0.11**|Candidate version - Not Released|Pre-Release on 24-04-2025|
 |**3.0.0.10**|Candidate version - Not Released|Pre-Release on 10-04-2025|
 |**3.0.0.9**|Candidate version - Not Released|Pre-Release on 26-03-2025|
 |**3.0.0.8**|Released|Pre-Release on 27-02-2025, Release on 06-03-2025|
@@ -51,6 +52,26 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.11
+**Added Features**
+* TreeView items can now be expanded on Group-level
+* WIP: A new module to add NCBGDepartureTracks and WorkzoneDepartureTracks was added
+* The AreaStatus of an object was added to the differences-table in comparison mode
+* NamedObjects will be taken into account when using the comparison mode
+
+**Updated Features**
+* Some improvements were made for the Flank-Sheet module, based on user feedback
+* A bug was fixed for the Comparison-mode showing the wrong amount of differences
+* A minor bugfix was implemented for designing new Signals
+* A minor bug was fixed in the Telegrams & Packets module showing the wrong color to indicate violations
+* Measurements will be present with a 3 diget number from now on
+* The rounding strategy was adjusted for the Flank-Sheet module
+* The SpeedChangeMarker Design-Module was upgraded technically
+* An important bugfix was implemented for when exporting IMX files. The correct GML namespace will be added from now on
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.0.0.10
 **Added Features**
