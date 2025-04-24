@@ -59,6 +59,7 @@
 * WIP: A new module to add NCBGDepartureTracks and WorkzoneDepartureTracks was added
 * The AreaStatus of an object was added to the differences-table in comparison mode
 * NamedObjects will be taken into account when using the comparison mode
+* A new table was added to the TableDesigner to overview FlankProtectionConfigurations
 
 **Updated Features**
 * Some improvements were made for the Flank-Sheet module, based on user feedback
