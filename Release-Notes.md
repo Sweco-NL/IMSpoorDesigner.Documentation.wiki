@@ -56,10 +56,12 @@
 
 ### Version 3.0.0.12
 **Added Features**
-* 
+* No features were added in this version
 
 **Updated Features**
-* 
+* Multiple improvements were made for the Verschilplot-Tool
+* Improvements were made for the DesignNewObjects module related to DepartureTracks
+* Multiple minor issues were in the Measurement-Mode.
 
 **Removed Features**
 * No features were removed in this version
