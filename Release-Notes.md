@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.13**|In development, Not Released|No Expected Release Date|
+|**3.0.0.14**|In development, Not Released|No Expected Release Date|
+|**3.0.0.13**|Candidate version - Not Released|Pre-Release on 21-05-2025|
 |**3.0.0.12**|Candidate version - Not Released|Pre-Release on 12-05-2025|
 |**3.0.0.11**|Candidate version - Not Released|Pre-Release on 24-04-2025|
 |**3.0.0.10**|Candidate version - Not Released|Pre-Release on 10-04-2025|
@@ -53,6 +54,28 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.13
+**Added Features**
+* A new DesignModule for generating CbgDepartureTracks was added
+* The TableDesigner now syncs with the MapView, VariableExplorer and TreeView
+* An option to add Refs to a list was added in the VariableExplorer
+* An option to add 'Null' objects was added in the VaraibleExplorer 
+* DateTime values will now be handled as string by the VariableExplorer
+
+**Updated Features**
+* Userfeedback was processed for the Comparison-Tool
+* TableDesigner: Minor bugfixes were implemented for the Comparison-Tool and BaseObject-Tables
+* TableDesigner Export: Minor issues were solved when exporting the Comparison-Results
+* A minor bugfix was implemented for the RouteModule which caused an issue with TrackFragments
+* WIP: New way of creating objects in the ImxObjectFactory
+* Some bugs were solved in the Repository related to test-result from the OTAP project
+* The implementation of e.g. NID_RADIO was adjusted according to the correct XSD format
+* new Guid() was replaced by Guid.NewGuid() to prevent from empty Puics
+
+**Removed Features**
+* No features were removed in this version
+
 
 ### Version 3.0.0.12
 **Added Features**
