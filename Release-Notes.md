@@ -58,10 +58,20 @@
 
 ### Version 3.0.0.14
 **Added Features**
-* 
+* From now on it is possible to see which FunctionalRoutes are extended with an ErtmsRoute on the map
+* An extra message was implemented when using a reference asset with the direction None in the BaliseGroup-Combine module
+* A new option to open and handle .zip files was added
+* A new option to rename the active Bundle was added
+* SSP-module was merged into the production version. SSP's can now be visualized
+* A new sort-method was added in the Object-Factory of the Telegrams & Packets module
+* New logic was added to determine when an Ertms-Route should be added when generting FunctionalRoutes
 
 **Updated Features**
-* 
+* Multiple bugfixes were implemented for TrackFragments Measures
+* A bugfix was implemented for the VariableExplorer to solve a chrash when opening an ErtmsRoute
+* Missing ErtmsValues were added in the VariableExplorer
+* An important bugfix was implemented for saving all of the present bundles instead of only the active bundle
+* A bugfix was implemented in the VariableExplorer when not showing the correct delta's
 
 **Removed Features**
 * No features were removed in this version
