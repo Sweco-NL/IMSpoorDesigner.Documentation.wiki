@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.15**|In development, Not Released|No Expected Release Date|
+|**3.0.0.16**|In development, Not Released|No Expected Release Date|
+|**3.0.0.15**|Candidate version - Not Released|Pre-Release on 17-06-2025|
 |**3.0.0.14**|Candidate version - Not Released|Pre-Release on 05-06-2025|
 |**3.0.0.13**|Candidate version - Not Released|Pre-Release on 21-05-2025|
 |**3.0.0.12**|Candidate version - Not Released|Pre-Release on 12-05-2025|
@@ -55,6 +56,27 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.15
+**Added Features**
+* Application-Profiles were added in order to set different selections of default TreeViewItems
+* The summary page of the Comparison-Table was added to the Excel export
+* TrackFragments can be generated for all kind of TC-Markers
+
+**Updated Features**
+* PointTrackAssets will be placed vertical on the tracks if the Direction is set to Unknown or None when Upstream or Downstream was expected
+* Some improvements were made based on Userfeedback in the Flank-Module
+* Some minor bugs were fixed in the VariableExplorer when opening EndOfAuthority objects
+* NID_Radio input will no longer cause exceptions in the VariableExplorer
+* The DemarcationMarkers of DemarcatedAreas will no longer stay visible when the area itself is hidden
+* Rename Bundle was adjusted to Rename Snapshot for consistency
+* Some wierd TreeView behaviour was fixed with missing triple states of some of the TreeViewItems
+* UI-Blocking operations were moved to a Background-process in order to load Imx-files more smoothly
+* The TableDesigner was refactored for more stable peformances and extra measurements were made optional
+
+**Removed Features**
+* The old UI-elements and logic for selecting default TreeView-Items was removed in this version
+
 
 ### Version 3.0.0.14
 **Added Features**
