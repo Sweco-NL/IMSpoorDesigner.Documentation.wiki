@@ -57,6 +57,16 @@
 
 ## Release Details
 
+### Version 3.0.0.16
+**Added Features**
+* 
+
+**Updated Features**
+* 
+
+**Removed Features**
+* Removed the Symbol-Angle-Correction settings since it was no longer in use
+
 ### Version 3.0.0.15
 **Added Features**
 * Application-Profiles were added in order to set different selections of default TreeViewItems
