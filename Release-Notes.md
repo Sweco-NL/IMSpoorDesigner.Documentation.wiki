@@ -74,6 +74,7 @@
 * Some UI-improvements were made in the new Application-Profiles-settings
 * Objects will no longer stay attached/linked when editting multiple Telegrams/Packets at once
 * A bugfix was implemented for an error when opening Ertms(Transition)Signal in the VariableExplorer
+* A bugfix was implemented in the DFS-RouteModule-Extension. Generating FunctionalRoutes in Imx 5.0.0 was no longer possible
 
 **Removed Features**
 * Removed the Symbol-Angle-Correction settings since it was no longer in use
