@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.16**|In development, Not Released|No Expected Release Date|
+|**3.0.0.17**|In development, Not Released|No Expected Release Date|
+|**3.0.0.16**|Candidate version Patch - Not Released|Pre-Release on 25-06-2025|
 |**3.0.0.15**|Candidate version - Not Released|Pre-Release on 17-06-2025|
 |**3.0.0.14**|Candidate version - Not Released|Pre-Release on 05-06-2025|
 |**3.0.0.13**|Candidate version - Not Released|Pre-Release on 21-05-2025|
@@ -59,10 +60,20 @@
 
 ### Version 3.0.0.16
 **Added Features**
-* 
+* Added logic to show assets with an invalid direction as orange on the map. (None/Unknown when Down- or Upstream was expected and the same for the other way around)
+* A pop-up was added in the TableDesigner when activating the ComparisonTable when the Comparison-Mode is not active
+* Combining-/CombinationTracks will be shown on the map from now on
+* A new implementation of the "Open in New situation" was implemeted. Suitable for Imx 12.0.0
+* SwecoSchemaValues was readded for Imx 12.0.0
 
 **Updated Features**
-* 
+* Fixed issue for the DesignNewObjects module when designing PPC-Tracks or AxleCounterSections in IMX 5.0.0 <
+* Fixed issue when parsing a UserArea with to many decimals
+* Fixes were implemented for the Compare-Objects module with incorrect difference-counters in the TreeView
+* All objects in the DesignNewObjects module will from now on be rounded to 3 digets when designing
+* Some UI-improvements were made in the new Application-Profiles-settings
+* Objects will no longer stay attached/linked when editting multiple Telegrams/Packets at once
+* A bugfix was implemented for an error when opening Ertms(Transition)Signal in the VariableExplorer
 
 **Removed Features**
 * Removed the Symbol-Angle-Correction settings since it was no longer in use
