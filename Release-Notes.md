@@ -59,15 +59,17 @@
 
 ## Release Details
 
-### Version 3.0.0.16
+### Version 3.0.0.17
 **Added Features**
-*
+* Two new ways of sorting were added to the TreeView: Sort by Puic ASC and DESC
+* A new option was added to the VariableExplorer to copy the Puic or Name from a Ref variable
+* Deleted-Objects are now visible on the map and interacting with the TreeView
 
 **Updated Features**
-* 
+* Various userfeedback was processed for the FlankFinder-Module
 
 **Removed Features**
-* 
+* No features were removed in this version
 
 ### Version 3.0.0.16
 **Added Features**
