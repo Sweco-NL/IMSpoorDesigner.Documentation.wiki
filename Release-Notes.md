@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.18**|In development, Not Released|No Expected Release Date|
+|**3.0.0.19**|In development, Not Released|No Expected Release Date|
+|**3.0.0.18**|Released as Patch - Not Released|Pre-Release on 08-07-2025|
 |**3.0.0.17**|Candidate version - Not Released|Pre-Release on 02-07-2025|
 |**3.0.0.16**|Released as Patch - Not Released|Pre-Release on 25-06-2025|
 |**3.0.0.15**|Candidate version - Not Released|Pre-Release on 17-06-2025|
@@ -58,6 +59,18 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.18
+**Added Features**
+* No features were added in this version
+
+**Updated Features**
+* A bug was solved when moving BaliseGroups with the DesignNewObjects-Module
+* The Telegrams & Packets-module will no longer chrash when invalid values are presented in a packet
+* The VariableExplorer is now able to show validation results if a proper validator was attached
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.0.0.17
 **Added Features**
