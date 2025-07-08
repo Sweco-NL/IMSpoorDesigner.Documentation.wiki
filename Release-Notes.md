@@ -62,12 +62,14 @@
 
 ### Version 3.0.0.18
 **Added Features**
-* No features were added in this version
+* Directions of FunctionalRoutes is from now on visible on the map
 
 **Updated Features**
 * A bug was solved when moving BaliseGroups with the DesignNewObjects-Module
 * The Telegrams & Packets-module will no longer chrash when invalid values are presented in a packet
 * The VariableExplorer is now able to show validation results if a proper validator was attached
+* An bug in the VariableExplorer was fixed. Clicking on Input fields was not always possible due to an invisible overlay
+* Bugfixes were implemented for the '+' button in the VariableExplorer for Ref and ListRef properties
 
 **Removed Features**
 * No features were removed in this version
