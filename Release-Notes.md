@@ -61,7 +61,7 @@
 
 ## Release Details
 
-### Version 3.0.0.18
+### Version 3.0.0.19
 **Added Features**
 * Work in Progress
 
