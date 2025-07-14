@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.19**|In development, Not Released|No Expected Release Date|
+|**3.0.0.20**|In development, Not Released|No Expected Release Date|
+|**3.0.0.19**|Candidate version - Not Released|Pre-Release on 14-07-2025|
 |**3.0.0.18**|Released as Patch - Not Released|Pre-Release on 08-07-2025|
 |**3.0.0.17**|Candidate version - Not Released|Pre-Release on 02-07-2025|
 |**3.0.0.16**|Released as Patch - Not Released|Pre-Release on 25-06-2025|
@@ -59,6 +60,17 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.18
+**Added Features**
+* Work in Progress
+
+**Updated Features**
+* Work in Progress
+
+**Removed Features**
+* No features were removed in this version
+
 
 ### Version 3.0.0.18
 **Added Features**
