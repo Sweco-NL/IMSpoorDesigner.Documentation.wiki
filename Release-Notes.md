@@ -63,10 +63,16 @@
 
 ### Version 3.0.0.19
 **Added Features**
-* Work in Progress
+* A link was added in the top-ribbon of the application to link to user-manuals
+* CombinationTracks can now be created by DesignNewObjects module
 
 **Updated Features**
-* Work in Progress
+* Some fixes were implemented for Object-Sorting in the different TreeViews
+* A selection bug was solved when Desinging new object and selecting a RailConnection as reference
+* A bug was solved for combining BaliseGroups manually
+* Last fixes were implemented for the FlankSheet, Functionality is finished for now
+* Minor bugfix was implemented for the TreeView top-level selection
+* Minor bugfix was implemented for when selecting Puic's from the VariableExplorer
 
 **Removed Features**
 * No features were removed in this version
