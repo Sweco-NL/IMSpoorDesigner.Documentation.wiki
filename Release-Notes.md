@@ -3,7 +3,9 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.20**|In development, Not Released|No Expected Release Date|
+|**3.0.0.22**|In development, Not Released|No Expected Release Date|
+|**3.0.0.21**|Candidate version - Not Released|Pre-Release on 24-07-2025|
+|**3.0.0.20**|Development version - Not Released|Pre-Release on 21-07-2025|
 |**3.0.0.19**|Candidate version - Not Released|Pre-Release on 14-07-2025|
 |**3.0.0.18**|Released as Patch - Not Released|Pre-Release on 08-07-2025|
 |**3.0.0.17**|Candidate version - Not Released|Pre-Release on 02-07-2025|
@@ -60,6 +62,19 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.20 & 3.0.0.21
+**Added Features**
+* SweepCorridors and SweepMovements can now be visualised correctly by the IMSpoorDesigner 
+* Combinging-/CombinationsTracks can be added and edited when using the Design-New-Objects module 
+
+**Updated Features**
+* A fix was implemented for the TreeView for not handling selected items correctly
+* A bugfixs was implemented for not showing all FoulingJunction-AxleCounterDetectionPoints-measurements on the map when using the Derived-Info-Table
+* Fixes were implemented for the Merger-Module
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.0.0.19
 **Added Features**
