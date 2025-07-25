@@ -64,6 +64,12 @@
 
 ## Release Details
 
+### Version 3.0.0.22
+**Updated Features**
+* (bugfix) Treeview visualisation settings according to profile when loading IMX
+* (bugfix) Toggle Analysis(Ribbon) => Active ComparisonMode keeps functioning after switching on /off
+* RuleEngine => Railconnection validation update
+
 ### Version 3.0.0.20 & 3.0.0.21
 **Added Features**
 * SweepCorridors and SweepMovements can now be visualised correctly by the IMSpoorDesigner 
