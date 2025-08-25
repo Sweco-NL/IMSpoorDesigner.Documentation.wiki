@@ -67,14 +67,20 @@
 
 ### Version 3.0.0.23
 **Added Features**
-* 
+* A remove button was added to the VEx in order to remove all kind of objects
+* A new button was added to add AxleCounterReferenceDirections via the Generative-Design-Tab
+* Platform-Clearance-Markers can now be added to the Imx via DesignNewObjects-Module
 
 **Updated Features**
-* 
+* An important refactor was peformed for the DFS-RouteModule to fix rare occuring Direction-bugs
+* The VEx '+' feature was upgraded and improved for all kind of objects
+* Logic for filling the BaliseListRefs from an ErtmsSignal was adjusted based on feedback of Hitachi
+* Logic for generating ErtmsRoutes was adjusted based on feedback Hitachi
+* The icons of the DesignNewObjects-Module were updated and synced with the MapView
+* Various bug-fixes were implemented in the general TreeView
 
 **Removed Features**
 * No features were removed in this version
-
 
 ### Version 3.0.0.22
 **Updated Features**
