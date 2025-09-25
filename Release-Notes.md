@@ -3,7 +3,9 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.24**|In development, Not Released|No Expected Release Date|
+|**3.0.0.26**|In development, Not Released|No Expected Release Date|
+|**3.0.0.25**|Candidate version - Not Released|Pre-Release on 25-09-2025|
+|**3.0.0.24**|Not Released|-|
 |**3.0.0.23**|Candidate version - Not Released|Pre-Release on 25-08-2025|
 |**3.0.0.22**|Released|Released on 25-07-2025|
 |**3.0.0.21**|Released|Released on 24-07-2025|
@@ -64,6 +66,30 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.24 & 3.0.0.25
+**Added Features**
+* A new way of removing Imx object was implemented in combination with the VEx
+* A new way of user-feedback was implemented to alert users for Errors and Successes
+* A new module was implemented for placing GeoPosMarkers automatically
+* A new visualisation was added for NCBG-Areas
+* CSS- and RBC-Markers will from now on be drawn on the map when enabled
+* A new module was added in order to add Reference-Directions to AxleCounterSections automatically
+
+**Updated Features**
+* An 'Search-Depth' was added to the Measurement method/tab to make sure also longer routes can be found
+* Minor bugfix in the Measurment-Control not showing the SwitchPositions when a route crosses a Junction
+* A minor bugfix was implemented in the VEx when trying to remove the last Ref-item of an object
+* The Multiple-Select Pop-Up was upgraded in order to be more userfriendly
+* Minor UI changes in the VEx were implemented
+* Update in the T&P module makes sure that an empty Telegram can be added to Balises
+* Empty Telegrams will from now on always contain a Packet 255 when added via the T&P-Module
+* NID_PACKET, Q_DIR, Q_SCALE and L_PACKET will from now on be added by default when adding a empty packet to a Telegram via the T&P-Module
+
+**Removed Features**
+* The old Select-Objects module was removed due to the fact it is not used anymore and also not up to date
+* The dupplicate Remove-Methods were removed which were used to remove objects from the Imx
+
 
 ### Version 3.0.0.23
 **Added Features**
