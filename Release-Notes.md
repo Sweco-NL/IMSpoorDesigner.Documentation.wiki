@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.26**|In development, Not Released|No Expected Release Date|
+|**3.0.0.27**|In development, Not Released|No Expected Release Date|
+|**3.0.0.26**|Candidate version - Not Released|Pre-Release on 01-10-2025|
 |**3.0.0.25**|Candidate version - Not Released|Pre-Release on 25-09-2025|
 |**3.0.0.24**|Not Released|Internal version|
 |**3.0.0.23**|Candidate version - Not Released|Pre-Release on 25-08-2025|
@@ -66,6 +67,26 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.26
+**Added Features**
+* A new option was added to the TableDesigner to make Comparisson-Mode optional. For larger files this save a lot of time when loading the file
+* The VEx will from now on also show referenced object of child-elements such as Balises under a BaliseGroup and so on the Telegrams and Conditions
+* The change above also results in a change when removing objects with the correct references
+* A new module was added in order to determine the Sr-Approaches of ErtmsSignals
+* A new module was added in order to determine an Ataf-location if needed
+
+**Updated Features**
+* A bugfix was implemented for not being able to select RailConnection when using DesignNewObjects and other modules
+* A bugfix was implemented for not showing the final screen in the DesignNewObject module when designing
+* Various peformance issues were solved in the TreeView so that updates are not triggerd when not needed
+* Telegrams will no longe be deselected when adding a Condition with the T&P-Module
+* Various fixes were implemented in the Rounding-Module based on feedback of Hitachi
+* A Core updated was implemented for Imx 15.0.0
+* The last item of a Refs-attribute can now be deleted with the VEx
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.0.0.24 & 3.0.0.25
 **Added Features**
