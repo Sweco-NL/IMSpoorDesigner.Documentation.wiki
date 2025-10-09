@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.27**|In development, Not Released|No Expected Release Date|
+|**3.0.0.28**|In development, Not Released|No Expected Release Date|
+|**3.0.0.27**|Candidate version - Not Released|Pre-Release on 09-10-2025|
 |**3.0.0.26**|Candidate version - Not Released|Pre-Release on 30-09-2025|
 |**3.0.0.25**|Candidate version - Not Released|Pre-Release on 25-09-2025|
 |**3.0.0.24**|Not Released|Internal version|
@@ -67,6 +68,30 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.27
+**Added Features**
+* A new feature was added to the VEx to zoom to RailConnectionInfo and TrackFragments
+* The Expandable header of the VEx objects are restyled and now less space consuming
+* A new feature was added in the T&P-Module to be able to use Packets in session
+* The Overshoot-Table was refactored and set-up in a new way (Derived-Info)
+* Base functionality for the Multi-Edit VEx was added
+
+**Updated Features**
+* Various UI-improvements were implemented in the VEx based on user-feedback
+* Minor bugfix in DesignNewObjects module for showing the old style of feedback
+* SpeedSign icon was replaced for a version with speed 80 instead of 10 in the DesignNewObjectModule
+* A bugfix was implemented in the T&P-Module for session Telegrams
+* Various peformance issues were solved in the VEx
+* A bugfix for the DesignNewObject-Module when placing ReflectorPosts
+* From now on only visible items in the TreeView will be (un)checked when the group item is toggled
+* The TreeView will no longer completely expand when searching in it
+* CSS-Area markers will from now on be shown on the map when toggled
+* The name of a referenced NamedObject in the VEx will from know on show the Name of the referenced object
+
+**Removed Features**
+* No features were removed in this version
+
 
 ### Version 3.0.0.26
 **Added Features**
