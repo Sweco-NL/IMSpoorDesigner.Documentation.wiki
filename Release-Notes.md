@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.28**|In development, Not Released|No Expected Release Date|
+|**3.0.0.29**|In development, Not Released|No Expected Release Date|
+|**3.0.0.28**|Candidate version - Not Released|Pre-Release on 22-10-2025|
 |**3.0.0.27**|Candidate version - Not Released|Pre-Release on 09-10-2025|
 |**3.0.0.26**|Candidate version - Not Released|Pre-Release on 30-09-2025|
 |**3.0.0.25**|Candidate version - Not Released|Pre-Release on 25-09-2025|
@@ -68,6 +69,21 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.28
+**Added Features**
+* Updated Mode-Manager logic was added to improve the user experience and stability
+
+**Updated Features**
+* A bug was fixed for not being able to Add, Move and Remove ReflectorPosts
+* The TreeView search algorithm was optimized and minor bugs were solved
+* The TreeView will nog langer Expand when stop searching
+* A bug was fixed when moving InstallationCabinets
+* Referenced objects will from now on have a differtent color in the VEx
+* Multiple minor bugs were solved in the T&P-Module
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.0.0.27
 **Added Features**
