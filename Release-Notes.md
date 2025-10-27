@@ -71,7 +71,7 @@
 
 ## Release Details
 
-### Version 3.0.0.28
+### Version 3.0.0.29
 **Added Features**
 * No features were added in this version
 
