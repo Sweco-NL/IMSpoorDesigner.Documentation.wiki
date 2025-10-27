@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.29**|In development, Not Released|No Expected Release Date|
+|**3.0.0.30**|In development, Not Released|No Expected Release Date|
+|**3.0.0.29**|Special Candidate version - Not Released|Pre-Release on 27-10-2025|
 |**3.0.0.28**|Candidate version - Not Released|Pre-Release on 22-10-2025|
 |**3.0.0.27**|Candidate version - Not Released|Pre-Release on 09-10-2025|
 |**3.0.0.26**|Candidate version - Not Released|Pre-Release on 30-09-2025|
@@ -69,6 +70,18 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.28
+**Added Features**
+* No features were added in this version
+
+**Updated Features**
+* From now on it is possible to compare various Imx versions. (For example 5.0.0 > 12.0.0)
+* From now on there is an option to show all objects where a comparing hase failed to execute
+
+**Removed Features**
+* No features were removed in this version
+
 
 ### Version 3.0.0.28
 **Added Features**
