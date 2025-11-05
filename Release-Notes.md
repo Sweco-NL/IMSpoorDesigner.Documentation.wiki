@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.31**|In development, Not Released|No Expected Release Date|
+|**3.0.0.32**|In development, Not Released|No Expected Release Date|
+|**3.0.0.31**|Candidate version - Not Released|Pre-Release on 05-11-2025|
 |**3.0.0.30**|Candidate version - Not Released|Pre-Release on 30-10-2025|
 |**3.0.0.29**|Special Candidate version - Not Released|Pre-Release on 27-10-2025|
 |**3.0.0.28**|Candidate version - Not Released|Pre-Release on 22-10-2025|
@@ -71,6 +72,31 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.31
+**Added Features**
+* InterlockingUnits were added to the DesignNewObject-Module as Building-Block
+* RadioBlockCenters were added to the DesignNewObject-Module as Building-Block
+* CentralSaftySystems were added to the DesignNewObject-Module as Building-Block
+* RadioBlockCenterAreas were added to the DesignNewObject-Module as Building-Block
+* CentralSaftySystemAreas were added to the DesignNewObject-Module as Building-Block
+* NonCentrallyOperatedAreas were added to the DesignNewObject-Module as Building-Block
+* PowerOffRelays were added to the DesignNewObject-Module as Building-Block
+* A new kind of objects were added to the DesignNewObject-Module: Non-Locational BaseObjects
+* A new SelectionManager was implemented in the IMSpoorDesigner
+
+**Updated Features**
+* An detailed description and requirements were added to the DesignNewObjects-Module to give the user more context 
+* Various bugfixes for the ModeManager were implemented to improve/repair the Design-Flow
+* Selection of items in the TreeView was improved
+* Various improvements were made for the FlankSheet to retrieve a better output
+* AxleCounterDetectionPoints will be shown at the correct side of the Track, based on the RailSide attribute
+* A bugfix for the X, Y, Lat, Lng and KM-values was implemented on the Map when moving the mouse 
+* Objects will be green highlighted when selected in Measurement-Mode again
+
+**Removed Features**
+* The original SelectionManager was reorganized
+
 
 ### Version 3.0.0.30
 **Added Features**
