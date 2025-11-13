@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.32**|In development, Not Released|No Expected Release Date|
+|**3.0.0.33**|In development, Not Released|No Expected Release Date|
+|**3.0.0.32**|Candidate version - Not Released|Pre-Release on 13-11-2025|
 |**3.0.0.31**|Candidate version - Not Released|Pre-Release on 05-11-2025|
 |**3.0.0.30**|Candidate version - Not Released|Pre-Release on 30-10-2025|
 |**3.0.0.29**|Special Candidate version - Not Released|Pre-Release on 27-10-2025|
@@ -72,6 +73,22 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.0.0.32
+**Added Features**
+* Major peformance improvement for the VEx because of a refactor action
+* Important fixes were implemented to determine the correct AtMeasure for objects
+
+**Updated Features**
+* Reference directions of RailConnection will from now on rotate when the Map-Rotation is adjusted
+* A bug was fixed to rotate AxleCounterDetectionPoints with the same amount as the Map-Rotation
+* Naming of SignalAspectRelations was fixed in the TreeView
+* The VEx will from now on only update when realy needed (SelectionManager issued to much requests)
+* Minor fixes for the ModeManager were implemented
+* A minor bug in the DepartureTrackDesign-Module was fixex for NCBG-DepartureTracks
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.0.0.31
 **Added Features**
