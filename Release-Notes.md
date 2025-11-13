@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.33**|In development, Not Released|No Expected Release Date|
+|**3.0.0.34**|In development, Not Released|No Expected Release Date|
+|**3.0.0.33**|Candidate version - Not Released|Pre-Release on 13-11-2025|
 |**3.0.0.32**|Candidate version - Not Released|Pre-Release on 13-11-2025|
 |**3.0.0.31**|Candidate version - Not Released|Pre-Release on 05-11-2025|
 |**3.0.0.30**|Candidate version - Not Released|Pre-Release on 30-10-2025|
@@ -74,7 +75,7 @@
 
 ## Release Details
 
-### Version 3.0.0.32
+### Version 3.0.0.32 & 3.0.0.33
 **Added Features**
 * Major peformance improvement for the VEx because of a refactor action
 * Important fixes were implemented to determine the correct AtMeasure for objects
