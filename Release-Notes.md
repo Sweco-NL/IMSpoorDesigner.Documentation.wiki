@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.0.0.34**|In development, Not Released|No Expected Release Date|
+|**3.1.0.1**|In development, Not Released|No Expected Release Date|
+|**3.1.0.0**|Candidate version - Not Released|Pre-Release on 02-12-2025|
 |**3.0.0.33**|Candidate version - Not Released|Pre-Release on 13-11-2025|
 |**3.0.0.32**|Candidate version - Not Released|Pre-Release on 13-11-2025|
 |**3.0.0.31**|Candidate version - Not Released|Pre-Release on 05-11-2025|
@@ -74,6 +75,28 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.1.0.0
+**Added Features**
+* Major changes were applied during a refactor to detach the TreeViewManager
+* Multi-Edit logic was added to the VEx with basic functionalities
+* LineSideElectronicUnit will from now on be shown on the Geographical map
+* New extended Filter-Logic was added to the TreeView to create complex search-operations
+
+**Updated Features**
+* An important bugfix was added in the TreeView to prevent the TreeView from overriding Names of BaseObjects
+* The legend of the SSP-Visual was fixed and will appear again when activating the SSP-Mode
+* The thresshold for the Deselction-Warning was set to 5
+* VEx-object will no longer be drawn on top of another object when selecting via the TableDesigner
+* A minor bugfix was implemented for when trying to show a Callout for an object without an location
+* The name of FunctionalRoutes will be displayed in the TreeView with a default format (Actual name will be ignored since it should be null)
+* Various minor adjustments were made in the Flanksheet
+* A minor bugfix was implemented in the Measurement-History-Module
+* A bugfix for adding Balises to an existing group was implemented
+* A bugfix for the ComparsionMode was implemented after a failure due to the Refactoring of the TreeViewManager
+
+**Removed Features**
+* The old Gradient-Marker logic was removed from the IMSpoorDesigner solution
 
 ### Version 3.0.0.32 & 3.0.0.33
 **Added Features**
