@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.1.0.1**|In development, Not Released|No Expected Release Date|
+|**3.1.0.2**|In development, Not Released|No Expected Release Date|
+|**3.1.0.1**|Candidate version - Not Released|Pre-Release on 03-12-2025|
 |**3.1.0.0**|Candidate version - Not Released|Pre-Release on 03-12-2025|
 |**3.0.0.33**|Candidate version - Not Released|Pre-Release on 13-11-2025|
 |**3.0.0.32**|Candidate version - Not Released|Pre-Release on 13-11-2025|
@@ -76,7 +77,7 @@
 
 ## Release Details
 
-### Version 3.1.0.0
+### Version 3.1.0.0 & 3.1.0.1
 **Added Features**
 * Major changes were applied during a refactor to detach the TreeViewManager
 * Multi-Edit logic was added to the VEx with basic functionalities
