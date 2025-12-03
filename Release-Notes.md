@@ -82,6 +82,7 @@
 * Multi-Edit logic was added to the VEx with basic functionalities
 * LineSideElectronicUnit will from now on be shown on the Geographical map
 * New extended Filter-Logic was added to the TreeView to create complex search-operations
+* A temporary check was added to validate whether the name attribute of a BaseObject is not equal to the Puic
 
 **Updated Features**
 * An important bugfix was added in the TreeView to prevent the TreeView from overriding Names of BaseObjects
