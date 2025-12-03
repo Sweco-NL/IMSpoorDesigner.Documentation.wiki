@@ -4,7 +4,7 @@
 |Version|Release Status|Release Date|
 |---|---|---|
 |**3.1.0.1**|In development, Not Released|No Expected Release Date|
-|**3.1.0.0**|Candidate version - Not Released|Pre-Release on 02-12-2025|
+|**3.1.0.0**|Candidate version - Not Released|Pre-Release on 03-12-2025|
 |**3.0.0.33**|Candidate version - Not Released|Pre-Release on 13-11-2025|
 |**3.0.0.32**|Candidate version - Not Released|Pre-Release on 13-11-2025|
 |**3.0.0.31**|Candidate version - Not Released|Pre-Release on 05-11-2025|
@@ -83,6 +83,7 @@
 * LineSideElectronicUnit will from now on be shown on the Geographical map
 * New extended Filter-Logic was added to the TreeView to create complex search-operations
 * A temporary check was added to validate whether the name attribute of a BaseObject is not equal to the Puic
+* A new module to fill the CountDirections was added to the Generative-Design-Tab
 
 **Updated Features**
 * An important bugfix was added in the TreeView to prevent the TreeView from overriding Names of BaseObjects
