@@ -78,6 +78,36 @@
 
 ## Release Details
 
+### Version 3.1.0.2
+**Added Features**
+* Markers from (Ertms-)Areas will from now on be shown when designing Areas
+* The Table-Export of the Comparison mode are aligned with the export of the ProRail-Format
+* From now on it is possible to Save and Import TreeView-Filters using the new Filter-Logic
+* The logic for TreeItemSelection and Map-Visualisation was improved
+* The DFS-RouteModule was extended with logic to handle From- and ToMeasure objects. For FindNextTrackAsset method and the Project-AtMeasure method
+* DepartureSignals will from now on point in the correct direction (Away from the StopMarkerBoard/Signal)
+
+**Updated Features**
+* Fixed a minor bug in the SignalAspectRelation-Viewer when zooming towards the related Signals
+* Fixed a distance error in the BaliseGroupPlacement-Module when generating Combination-Optimisations
+* Fixed a bug in the T&P-Module when right clicking a Telegram or Packet the VEx did not react as expected
+* Partialy fixed a bug in the VEx for not always showing the '+'-button for ERTMS-Variables
+* Fixed an issue when removing objects from the Imx-File. The VEx window did not always open to complete the removal
+* Various fixes were implemented for the Comparison-Mode
+* A minor check was added for when a attribute of an Object was exceeding the max amount of characters for an Excel-Export
+* A minor fix was implemented for custom FunctionalRoute-Names in the TreeView 
+* A bugfix was implemented for the TableDesigner when switching between Snapshots
+* The TreeView-Selection/Zoom-function was restored for Design-TreeViews
+* The zoom logic for a list of references was restored in the VEx
+* A minor bugfix was implemented for Junction-Names in the TreeView
+* The Expand-All logic was fixed for the MainTreeView
+* A minor bugfix was implemented in the DemarcationMarker-Module for NCBG-DepartureTracks
+* The (Empty)-Text logic was restored in the VEx
+
+**Removed Features**
+* Old measurement method were removed since the DFS-RouteModule will now handle Line-Object cases
+* The DerivedInfo helper was removed since it was no longer used in the IMSpoorDesigner
+
 ### Version 3.1.0.0 & 3.1.0.1
 **Added Features**
 * Major changes were applied during a refactor to detach the TreeViewManager
