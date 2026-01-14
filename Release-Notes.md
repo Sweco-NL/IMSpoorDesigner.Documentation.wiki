@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.1.0.3**|In development, Not Released|No Expected Release Date|
+|**3.1.0.4**|In development, Not Released|No Expected Release Date|
+|**3.1.0.3**|Candidate version - Not Released|Pre-Release on 14-01-2026|
 |**3.1.0.2**|Candidate version - Not Released|Pre-Release on 18-12-2025|
 |**3.1.0.1**|Candidate version - Not Released|Pre-Release on 03-12-2025|
 |**3.1.0.0**|Candidate version - Not Released|Pre-Release on 03-12-2025|
@@ -77,6 +78,34 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.1.0.3
+**Added Features**
+* InsulatedJoints and other Rail-Related objects will from now on show on which Rail they are connected if the correct data is present
+* Location-Related objects will from now on get a default empty location when created via the VEx
+* SweepCorridors can from now on be added via GenerativeDesign Actions
+* LineSideElectronic-Units can be added via the DesignNewObjects-Module 
+* The name of Signs and SpeedSigns is from now on formatted in the TreeView
+* Various UI-Improvements were implemented for the VEx, e.g.: Labels for Attributes are now reactive to the allowed space/width
+* A new method was added to the DFS-Module to find routes inside a LineTrackAsset such as a PlatformWall
+* A new module was added to determine the DepartureLocations and DepartureDetection of LevelCrossings
+
+**Updated Features**
+* Various fixes were implemented in the Flanksheet for DSL-Applied and Gradients
+* A Bugfix was implemented for the DesignNewObjects-Module for the Track-Offset settings of a TrackAsset
+* A Bugfix was implemented in the BaliseGroupPlacement flow because Balises in the Group were not moving along
+* A Bugfix was implemented for the DesignNewObjects-Module for when placing or adjusting Reflector-Posts
+* Selection via the TableDesigner was adjusted to make it more smooth and stable
+* An improvement was implemented for the DesignNewObjects-Module to make sure non-active BuildingBlocks will not respond to messages/triggers
+* Various fixes were implemented in the VEx because some attributes were not shown and couldn't be created by the user
+* The Edit/Create button of the DesignNewObjects-Module was refactored because of unexpected behaviour
+* A minor Bugfix for the T&P-Module was implemented for Session-Packets not taking values into account
+* Various fixes for Zoom behaviour in relation to the Map and TreeView were implemented
+* A Bugfix for the BaliseGroupPlacement-Module was implemented because it was not possible to combine projected BaliseGroups
+* The zoom-function for DemarcationMarkers via the VEx was restored
+
+**Removed Features**
+* The Find RouteBetweenBaseObjects function of the DFS-Module was removed because it was no longer needed
 
 ### Version 3.1.0.2
 **Added Features**
