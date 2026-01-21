@@ -33,7 +33,7 @@
 |**3.0.0.11**|Candidate version - Not Released|Pre-Release on 24-04-2025|
 |**3.0.0.10**|Candidate version - Not Released|Pre-Release on 10-04-2025|
 |**3.0.0.9**|Candidate version - Not Released|Pre-Release on 26-03-2025|
-|**3.0.0.8**|Released|Pre-Release on 27-02-2025, Release on 06-03-2025|
+|**3.0.0.8**|Released|Pre-Release on 27-02-2025 & Release on 06-03-2025|
 |**3.0.0.7**|Candidate version Patch - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.6**|Candidate version - Not Released|Pre-Release on 17-02-2025|
 |**3.0.0.5**|Released|Release on 29-01-2025|
@@ -56,7 +56,7 @@
 |**2.0.8.0**|Released|Released on 18-04-2024|
 |**2.0.7.0**|Candidate version - Not Released|Pre-Release on 28-03-2024|
 |**2.0.6.0**|Candidate version - Not Released|Pre-Release on 29-02-2024|
-|**2.0.5.0**|Released|Pre-Release on 06-02-2024 - Release on 13-02-2024|
+|**2.0.5.0**|Released|Pre-Release on 06-02-2024 & Release on 13-02-2024|
 |**2.0.4.0**|Candidate version - Not Released|Pre-Release on 21-11-2023|
 |**2.0.3.0**|Released|Released on 09-11-2023|
 |**2.0.2.0**|Candidate version - Not Released|Pre-Release on 02-11-2023|
