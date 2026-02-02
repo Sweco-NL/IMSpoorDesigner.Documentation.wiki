@@ -80,6 +80,37 @@
 
 ## Release Details
 
+### Version 3.1.0.4
+**Added Features**
+* Multi-Edit is now also available for Ref and Refs-Properties
+* Multi-Edit is now also available for List-Properties
+* A DesignRule was added to prevent object to have a (0,0,0) location
+* New logic was added to display FlankProtectionConfiguration per Switch instead of for all Switches at once
+* New Remove logic was added to the Repository so that any object can be removed from the Repository, even if it is a Child-Object
+* Logic-Adjustments were implemented for the LevelCrossingAnnouncement-Module
+* A new DFS-Configuration was added to the DFS-RouteModule to set a Minimum-RouteLength instead of only a Maximum-RouteLength
+
+**Updated Features**
+* Minor bugfix for the VEx for content not taking up all the available space
+* (Base)Labels will from now on align with the angle of the user-view and will react to the Map-Rotation
+* The DFS-RouteModule was adjusted so that it could handle SingleDiamondCrossings with a S-T-Passage instead of an P-Q
+* The map will no longer zoom to the RailConnection-Extends when selecting a RailConnection as reference object while Designing new objects
+* Some selection issues were solved so that the Zoom-To function of the VEx is working as expected again
+* The TreeView behaviour was adjusted so that it could handle Multi-Edit and default behaviour sush as using the arrow-keys
+* The remove-function via the VEx was adjusted so it could handle the deletion of NamedObjects and Child-Objects
+* The IMSpoorDesigner will no longer hide the loading-screen before ending the initialisation method
+* Groups of object will from now on end with the characters 's' in the TreeView (E.g. Balise > Balises)
+* A Minor bugfix for the TableDesigner was implemented so it will no longer throw an exception when a validation message is clicked
+* Minor bugfixes were implemented in the Design-New-Objects module to make it behave like expected
+* ReflectorPosts can now be placed like TrackAssets via the Design-New-Object module
+* Ghost-Objects will no longer appear after using the Design-New-Object module
+* The DFS-RouteModule is now able to handle RouteDecisions to limit the output result of a search attempt
+* The Clone Initial-Situation logic was restored
+
+**Removed Features**
+* The old Remove-Logic of the VEx was removed
+
+
 ### Version 3.1.0.3
 **Added Features**
 * InsulatedJoints and other Rail-Related objects will from now on show on which Rail they are connected if the correct data is present
