@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.1.0.5**|In development, Not Released|No Expected Release Date|
+|**3.1.0.6**|In development, Not Released|No Expected Release Date|
+|**3.1.0.5**|Candidate version - Not Released|Pre-Release on 11-02-2025|
 |**3.1.0.4**|Candidate version - Not Released|Pre-Release on 02-02-2025|
 |**3.1.0.3**|Released|Pre-Release on 14-01-2026 & Released on 21-01-2026|
 |**3.1.0.2**|Candidate version - Not Released|Pre-Release on 18-12-2025|
@@ -79,6 +80,35 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.1.0.5
+**Added Features**
+* A new remove method was added to the repository so that also Sub-object can be removed without knowing the actual parent object
+* From now on it is possible to remove a single Balise from a BaliseGroup via the VEx (This also works for other child-objects)
+* The Map-Rotation will be taken into account when drawing the (Base)Labels.
+* TreeView-Group names were adjusted so that Balise will be displayed as Balises to make it feel more logical that it's a list of objects
+* From now on the end or start of the PlatformWall can be used as a reference-object when designing new objects
+* Point-Objects like Reflector-Posts can now be designed like PointTrackAssets via the DesignNewObjects-Module
+* A new way of handling Take-Over-AxleCounterDetectionPoints was implemented to handle those situation for SweepCorridors and other section related items
+* A new module was added for XSD-Validation in the Delivery-Tab of the IMSpoorDesigner
+
+**Updated Features**
+* The BaliseGroup relation rule was updated since that the BaliseGroupName was removed since Imx version 10.0.0 and the check does no longer apply after that version and was now giving invalid validation messages
+* A bugfix was implemented in the TableDesigner for the FlankProtection-Table
+* A minor bug was fixed with the visibility of the FlankProtection of a SwitchMechanism
+* A bugfix was implemented in the Remove-method via the VEx so that ErtmsSignals can be removed safely
+* A bugfix was implemented in the DesignNewObject-Module for out of size map-icons
+* Some fixes were implemented in the T&P-module so that empty Telegrams can be added to one or more Balises
+* A minor loading-screen issue was solved so that the screen won't hide before the entire application is loaded
+* A bugfix was implemented in the DesignNewObjects-Module for not showing the object on the map when designing
+* A minor bugfix was implemented in the TableDesigner so that it won't show an error when clicking a validation-row
+* The VEx will no longer draw layers on top of each other when selecting objects in the TreeView or Table-Designer
+* Some fixes for the Move-Along-Line Design-Function were implented so it will no longer give an error
+
+**Removed Features**
+* 
+
+
 
 ### Version 3.1.0.4
 **Added Features**
