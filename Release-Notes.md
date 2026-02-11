@@ -91,6 +91,10 @@
 * Point-Objects like Reflector-Posts can now be designed like PointTrackAssets via the DesignNewObjects-Module
 * A new way of handling Take-Over-AxleCounterDetectionPoints was implemented to handle those situation for SweepCorridors and other section related items
 * A new module was added for XSD-Validation in the Delivery-Tab of the IMSpoorDesigner
+* Refs list can now be edited in Multi-Edit mode via the VEx
+* Ref properties can now be edited in Multi-Edit mode via the VEx
+* Objects can now be editted in Multi-Edit mode via the VEx
+* List-Items can be editted in Multi-Edit mode via the VEx and the value state will be updated
 
 **Updated Features**
 * The BaliseGroup relation rule was updated since that the BaliseGroupName was removed since Imx version 10.0.0 and the check does no longer apply after that version and was now giving invalid validation messages
