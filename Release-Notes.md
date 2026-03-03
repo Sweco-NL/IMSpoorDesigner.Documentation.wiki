@@ -3,9 +3,10 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.1.0.6**|In development, Not Released|No Expected Release Date|
-|**3.1.0.5**|Candidate version - Not Released|Pre-Release on 11-02-2025|
-|**3.1.0.4**|Candidate version - Not Released|Pre-Release on 02-02-2025|
+|**3.2.0.0**|In development, Not Released|No Expected Release Date|
+|**3.1.0.6**|Candidate version - Not Released|Pre-Release on 03-03-2026|
+|**3.1.0.5**|Candidate version - Not Released|Pre-Release on 11-02-2026|
+|**3.1.0.4**|Candidate version - Not Released|Pre-Release on 02-02-2026|
 |**3.1.0.3**|Released|Pre-Release on 14-01-2026 & Released on 21-01-2026|
 |**3.1.0.2**|Candidate version - Not Released|Pre-Release on 18-12-2025|
 |**3.1.0.1**|Candidate version - Not Released|Pre-Release on 03-12-2025|
@@ -81,6 +82,21 @@
 
 ## Release Details
 
+### Version 3.1.0.6
+**Added Features**
+* The Add- and Remove- Buttons are operational when using Multi-Edit in the VEx
+* The Flip-TrackSide logic was adjusted for Rail-Objects like AxleCounterDetectionPoints to make sure the Rail-Parameter is adjusted when using this button
+* First new style Packet-ViewModels were implemented for example for Packet 12, 44, 45 and 255. These will be used in the T&P-Module when designing Packets
+
+**Updated Features**
+* A minor bugfix was implemented in the Comparision-Mode when reading Imx 15.0.0 files
+* The GenerateReferenceDirections module was updated so that the user can provide directional information in case of existing AxleCounterSections
+* A minor bugfix was implemented so that the GenerateReferenceDirections won't end up in an infinite-loop
+* A leading or trailing space will no longer be added via the VEx when using the remove button 
+
+**Removed Features**
+* No features were removed in this version
+
 ### Version 3.1.0.5
 **Added Features**
 * A new remove method was added to the repository so that also Sub-object can be removed without knowing the actual parent object
@@ -110,7 +126,7 @@
 * Some fixes for the Move-Along-Line Design-Function were implented so it will no longer give an error
 
 **Removed Features**
-* 
+* No features were removed in this version
 
 
 
