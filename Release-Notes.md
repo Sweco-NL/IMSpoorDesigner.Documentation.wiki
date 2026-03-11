@@ -83,6 +83,21 @@
 
 ## Release Details
 
+### Version 3.2.0.0
+**Added Features**
+* Usersettings and filter will be stored at different location since they were removed by each software-update
+* A POC for SignalAspectRelations was added instead of the non-working visualisation-method
+* A new method was added to the DFS-RouteModule to find routes within an existing Route
+
+**Updated Features**
+* A minor bugfix was implemented for selecting and showing ProjectArea's on the map
+* A bugfix was implemented for the synchronisation when switching between situations 
+* A bugfix was implemented for when using Clone-Init as New
+* The VEx will update the status-icons after each change when using Multi-Edit
+
+**Removed Features**
+* The old SignalAspectRelations-Viewer was removed
+
 ### Version 3.1.0.6
 **Added Features**
 * The Add- and Remove- Buttons are operational when using Multi-Edit in the VEx
