@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.0.1**|In development, Not Released|No Expected Release Date|
+|**3.2.0.2**|In development, Not Released|No Expected Release Date|
+|**3.2.0.1**|Candidate version - Not Released|Pre-Release on 08-04-2026|
 |**3.2.0.0**|Released|Released on 11-03-2026|
 |**3.1.0.6**|Candidate version - Not Released|Pre-Release on 03-03-2026|
 |**3.1.0.5**|Candidate version - Not Released|Pre-Release on 11-02-2026|
@@ -82,6 +83,28 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.0.1
+**Added Features**
+* The missing PacketViewModels were added so that each Ertms-Packet can be designed in the same way
+* A new way of showing and exporting Chrash-Reports was introduced in order to retrieve more detailed exception messages
+* First set-up of the new CES-Module was added in the Design-Modules. Not yet accessable via the IMSpoorDesigner
+
+**Updated Features**
+* Various fixes were implemented in the SignalAspectRelation-Design-Module:
+* Distant-Signals are now taken into account when finding SupervisedLoctions along the route
+* SignalAspect and SignalAspectRelation Attributes will be partially filled in an automated way
+* The selected SignalAspectRoute is now also presented on the Map with the correct Aspect-Colors
+* The Aspects and Relations are now added to the TreeView and Repository directly while using the module
+* Overlapping Route-Parts are now updated in the view as well to make sure SignalAspectRelations are not designed twice 
+* The DepartureDetection-Module for LevelCrossings is now extended with an .Docx report function to export the generated/overviewed Platform-Situations
+* The DepartureDetection-Module was improved based on feedback of the Designers
+* The logic of the VEx was refactored so that only the Multi-Edit Proxy structure is maintained
+* Important bugfixes were implemented in the DfsRouteModule when searching for Sub-Routes within a main-route. (Extra PartialRouteLinks will no longer be added)
+* Various improvements for Session and situation-management were implemented to prevent from sync-issues
+
+**Removed Features**
+* Old Non-Proxy logic of the VEx was removed
 
 ### Version 3.2.0.0
 **Added Features**
