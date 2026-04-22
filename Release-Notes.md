@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.0.2**|In development, Not Released|No Expected Release Date|
+|**3.2.1.0**|In development, Not Released|No Expected Release Date|
+|**3.2.0.2**|Candidate version - Not Released|Pre-Release on 22-04-2026|
 |**3.2.0.1**|Candidate version - Not Released|Pre-Release on 08-04-2026|
 |**3.2.0.0**|Released|Released on 11-03-2026|
 |**3.1.0.6**|Candidate version - Not Released|Pre-Release on 03-03-2026|
@@ -83,6 +84,25 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.0.2
+**Added Features**
+* A Skeleton-Tree-View was added in order to see all not-present IMX object which could be added via the TAF later on
+* A new option was added to the DFS-Module in order to configurate which output is expected when searching from a LineTrackAsset
+* A new first version of the export method was introduced to export an IMX as Zip-Container
+* New logic was added in order to combine Report-Position-Parameter-Areas
+* A first set up was added in the DFS-Module to retrieve a SpeedProfile from an existing Route-Result
+
+**Updated Features**
+* A peformance fix was implemented in order to load large IMX-files in an accaptable time
+* A bugfix was implemented for the missing Packet-names in the VEx when looking at a Telegram
+* Various Feedback-items were implemented in the Platform-Zone-Module via Genertive-Design
+* The SignalAspect-Module was moved from the Analysis-Tab to the Design-Tab
+* The BaliseListRefs function of the ErtmsSignals was adjusted so that it can handle Signs as end objects of routes
+* The DFS-Module can now find LineTrackAssets in the FindSubRoute-function. This is a lot more efficient then when searching a new route
+
+**Removed Features**
+* The old Gradient-Marker buttons were removed from the Design-Tab
 
 ### Version 3.2.0.1
 **Added Features**
