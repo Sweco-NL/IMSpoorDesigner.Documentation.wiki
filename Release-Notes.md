@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.0**|In development, Not Released|No Expected Release Date|
+|**3.2.1.1**|In development, Not Released|No Expected Release Date|
+|**3.2.1.0**|Candidate version - Not Released|Pre-Release on 06-05-2026|
 |**3.2.0.2**|Candidate version - Not Released|Pre-Release on 22-04-2026|
 |**3.2.0.1**|Candidate version - Not Released|Pre-Release on 08-04-2026|
 |**3.2.0.0**|Released|Released on 11-03-2026|
@@ -84,6 +85,25 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.0
+**Added Features**
+* A new method to retrieve the Static-Speed-Profile of an existing route of the DFS-Module was implemented
+* Map-Icons were added for Local-Controls
+
+**Updated Features**
+* The logic for generating the SweepCorridors and SweepMovements was updated accoording to the new OVS-Rules
+* Various improvements were made for the DepatureDetection in the PlatformZones-Module based on designer-feedback
+* An important bugfix was added in the Repository to solve the problem of using an unreleated SignalingDesign when the original SignalingDesign is missing
+* Various peformance improvements were implemented in the Repository-Structure when loading Imx-files
+* Various peformance improvements were implemented in the VEx to make sure the most heavy processes are only performed onces
+* A bugfix was implemented in the DFS-Module when finding Sub-Routes in an existing Route. Temporary-Assets were not taken into account yet
+* A important bugfix was implemented in the VEx so that ERTMS-Variables can be added again when not present yet 
+* The closing behaviour of the Exception-Window was adjusted so that the default option is 'Continue'
+* A minor peformance improvement was implemented when showing/hiding objects on the map
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.2.0.2
 **Added Features**
