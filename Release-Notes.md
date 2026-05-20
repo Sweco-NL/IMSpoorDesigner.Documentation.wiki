@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.1**|In development, Not Released|No Expected Release Date|
+|**3.2.1.2**|In development, Not Released|No Expected Release Date|
+|**3.2.1.1**|Candidate version - Not Released|Pre-Release on 20-05-2026|
 |**3.2.1.0**|Candidate version - Not Released|Pre-Release on 06-05-2026|
 |**3.2.0.2**|Candidate version - Not Released|Pre-Release on 22-04-2026|
 |**3.2.0.1**|Candidate version - Not Released|Pre-Release on 08-04-2026|
@@ -85,6 +86,24 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.1
+**Added Features**
+* A new SignalAspectRelation-View modus was introduced to view Aspects and relations
+* A first version of the TAF functionality was added in this release to view a Skeleton-TreeView and add any kind of object
+
+**Updated Features**
+* A minor bugfix was introduced to solve the Zoom-To behaviour which can be toggled with F3
+* A minor bugfix was implemented for the AxleCounterSection-Reference-Directions to prevent from an endless loop
+* Various fixes were implemented for the SignalAspectRelation-Design Module based on user-feedback
+* VEx remove buttons will no longer be enabled when Design-Mode is not enabled
+* VEx Copy-Puic and Copy-Name functionalities were restored
+* Minor improvements in the DepartureDetection-Reports were implemented
+* Various important improvements for IMSpoorDesigner Session-Management were implemented
+* A bug with the visualisation of TC_69-Markers was solved
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.2.1.0
 **Added Features**
