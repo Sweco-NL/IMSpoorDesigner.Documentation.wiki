@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.2**|In development, Not Released|No Expected Release Date|
+|**3.2.1.3**|In development, Not Released|No Expected Release Date|
+|**3.2.1.2**|Candidate version - Not Released|Pre-Release on 09-06-2026|
 |**3.2.1.1**|Candidate version - Not Released|Pre-Release on 20-05-2026|
 |**3.2.1.0**|Candidate version - Not Released|Pre-Release on 06-05-2026|
 |**3.2.0.2**|Candidate version - Not Released|Pre-Release on 22-04-2026|
@@ -86,6 +87,20 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.2
+**Added Features**
+* EAK's can now be designed in IMX version 15.0.0 where it is a sub-object
+* Multiple SignalAspectRelationRoutes can be visualized in the SAR-Visualisation-Module
+
+**Updated Features**
+* A Bugfix for the DFS-RouteModule was implemented when finding SubRoutes (Measures and directions)
+* The Generate-Track-Fragments module will no longer show empty nodes when used
+* Various fixes were implemented for the DepartureDetection-/PlatformZone-Module
+* A Bugfix was implemented in the VEx/T&P-Module to make sure changes that were made keeps remained
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.2.1.1
 **Added Features**
