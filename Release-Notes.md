@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.3**|In development, Not Released|No Expected Release Date|
+|**3.2.1.4**|In development, Not Released|No Expected Release Date|
+|**3.2.1.3**|Candidate version - Not Released|Pre-Release on 16-06-2026|
 |**3.2.1.2**|Candidate version - Not Released|Pre-Release on 09-06-2026|
 |**3.2.1.1**|Candidate version - Not Released|Pre-Release on 20-05-2026|
 |**3.2.1.0**|Candidate version - Not Released|Pre-Release on 06-05-2026|
@@ -87,6 +88,22 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.3
+**Added Features**
+* Logic was added in order to display ATB-NG-Beacons at the correct side of the Track
+* Referenced-Objects will be displayed in an alphabetic order in the VEx from now on
+* A new module to visualize OCKs was added in this version
+
+**Updated Features**
+* The VEx will no longer show empty expanders when an object was opened in another instance of the VEx
+* AxleCounterDetectionPoints will no longer end up with an invalid direction after using the edit method of the DesignNewObjects-Module
+* Various improvements were made and logging was added for the Platform-Zones-Module
+* With the VEx it is possible to add and remove ERTMS-Variables again as expected
+* First testing scenarios for the SPAD/CES module were added
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.2.1.2
 **Added Features**
