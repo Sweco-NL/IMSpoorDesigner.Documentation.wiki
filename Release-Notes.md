@@ -94,6 +94,7 @@
 * Logic was added in order to display ATB-NG-Beacons at the correct side of the Track
 * Referenced-Objects will be displayed in an alphabetic order in the VEx from now on
 * A new module to visualize OCKs was added in this version
+* ATAF-Locations of ErtmsSignals will be shown with a new ATAF-Location-Marker symbol on the map
 
 **Updated Features**
 * The VEx will no longer show empty expanders when an object was opened in another instance of the VEx
