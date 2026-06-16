@@ -101,6 +101,7 @@
 * Various improvements were made and logging was added for the Platform-Zones-Module
 * With the VEx it is possible to add and remove ERTMS-Variables again as expected
 * First testing scenarios for the SPAD/CES module were added
+* A Bugfix was added for not updating the N-ITER variable in the Telegrams & Packets module when using the VEx-Add function
 
 **Removed Features**
 * No features were removed in this version
