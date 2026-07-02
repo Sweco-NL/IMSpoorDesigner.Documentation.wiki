@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.4**|In development, Not Released|No Expected Release Date|
+|**3.2.1.5**|In development, Not Released|No Expected Release Date|
+|**3.2.1.4**|Candidate version - Not Released|Pre-Release on 02-07-2026|
 |**3.2.1.3**|Candidate version - Not Released|Pre-Release on 16-06-2026|
 |**3.2.1.2**|Candidate version - Not Released|Pre-Release on 09-06-2026|
 |**3.2.1.1**|Candidate version - Not Released|Pre-Release on 20-05-2026|
@@ -88,6 +89,24 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.4
+**Added Features**
+* New logic was implemented to find the correct green-symbol when designing new objects
+* A first version of the Polygon-Design-ViewModel was added to the DesigNewObjectsModule
+* Named-Objects can now be added via the TAF
+* A new way of exporting IMX-Files was added: "Zip-container" accoording to the ProRail standard
+
+**Updated Features**
+* The symbol for ATB-VV-Beacons was adjsuted to the OBE-Standard
+* A bug was solved in the TAF when trying to edit/create multiple elements
+* An important bugfix was added in the VEx for not opening sub-nodes except for the first item
+* Various improvements were made in the Platform-Zones-Module based on designer feedback
+* Improvements for the generic LineTrackAsset-Design-ViewModel were added
+
+**Removed Features**
+* No features were removed in this version
+
 
 ### Version 3.2.1.3
 **Added Features**
