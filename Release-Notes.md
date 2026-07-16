@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.5**|In development, Not Released|No Expected Release Date|
+|**3.2.1.6**|In development, Not Released|No Expected Release Date|
+|**3.2.1.5**|Candidate version - Not Released|Pre-Release on 16-07-2026|
 |**3.2.1.4**|Candidate version - Not Released|Pre-Release on 02-07-2026|
 |**3.2.1.3**|Candidate version - Not Released|Pre-Release on 16-06-2026|
 |**3.2.1.2**|Candidate version - Not Released|Pre-Release on 09-06-2026|
@@ -89,6 +90,28 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.4
+**Added Features**
+* IMSpoorDesigner will now ask by unsaved changes if the user does not want to save these when closing the application
+* The DFS-Module can now find Sub-Routes between Junctions and Junctions and Junctions and TrackAssets
+* Polygon-TrackAssets can now be design via the DesignNewObjects-Module
+
+**Updated Features**
+* Various improvements were made in the Platfom-Zones-Module (Textual changes in the report and content related changes in the module)
+* A measurements towards a SpeedChangeMarker is possible again without any exceptions
+* Various improvements for BaliseGroup placement were implemented
+* ATB-VV-Installations can now be relocated properly
+* ATB-VV-Beacons and some Reflector-Posts have new icons on the map
+* The TAF is no longer available when the Design-Mode is not active
+* A bugfix in the DFS-Module was implemented when searching in an invalid Direction on a PartialRouteLink
+* Some ATB-NG Beacons weren't show on the map. That is fixed in this version
+* The VEX will show 2 RailConnectionInfo-Items on top of the VEx when showing a TrackAsset. Was only 1
+* Various updates in the SPAD/CES module were implemented
+
+**Removed Features**
+* The second VEx in the T&P-Module was removed
+
 
 ### Version 3.2.1.4
 **Added Features**
