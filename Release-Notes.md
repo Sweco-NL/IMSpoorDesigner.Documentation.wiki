@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.6**|In development, Not Released|No Expected Release Date|
+|**3.2.1.7**|In development, Not Released|No Expected Release Date|
+|**3.2.1.6**|Candidate version - Not Released|Pre-Release on 19-08-2026|
 |**3.2.1.5**|Candidate version - Not Released|Pre-Release on 16-07-2026|
 |**3.2.1.4**|Candidate version - Not Released|Pre-Release on 02-07-2026|
 |**3.2.1.3**|Candidate version - Not Released|Pre-Release on 16-06-2026|
@@ -91,7 +92,21 @@
 
 ## Release Details
 
-### Version 3.2.1.4
+### Version 3.2.1.6
+**Added Features**
+* BaliseListRefs can now be generated for ErtmsSignals and ErtmsRoutes via the GenerativeDesign-Tab
+
+**Updated Features**
+* An issue was solved in the VEx when adding more then 10 Refs for a object
+* Names in the TreeView will sync with the VEx from now on
+* The application will no longer end up in a infinite loading state when the map is not active when opening a file
+* Improvements were made for the "ProRail Luchtfoto" layers
+* Obeject which are drawn while designing will no longer stay on the map when the mode is closed
+
+**Removed Features**
+* No features were removed in this version
+
+### Version 3.2.1.5
 **Added Features**
 * IMSpoorDesigner will now ask by unsaved changes if the user does not want to save these when closing the application
 * The DFS-Module can now find Sub-Routes between Junctions and Junctions and Junctions and TrackAssets
