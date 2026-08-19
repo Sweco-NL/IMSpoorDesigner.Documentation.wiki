@@ -95,6 +95,7 @@
 ### Version 3.2.1.6
 **Added Features**
 * BaliseListRefs can now be generated for ErtmsSignals and ErtmsRoutes via the GenerativeDesign-Tab
+* A Design-Rule to find invalid Puic Refs was added to the TableDesigner
 
 **Updated Features**
 * An issue was solved in the VEx when adding more then 10 Refs for a object
