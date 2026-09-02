@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.7**|In development, Not Released|No Expected Release Date|
+|**3.2.1.8**|In development, Not Released|No Expected Release Date|
+|**3.2.1.7**|Candidate version - Not Released|Pre-Release on 02-09-2026|
 |**3.2.1.6**|Released|Released on 19-08-2026|
 |**3.2.1.5**|Candidate version - Not Released|Pre-Release on 16-07-2026|
 |**3.2.1.4**|Candidate version - Not Released|Pre-Release on 02-07-2026|
@@ -91,6 +92,30 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.7
+**Added Features**
+* Locks will be shown on the map from now on to visualize where those are applied
+* StopMarkerBoards will now show on the map when a Purple-Shunting-Lamp is attached
+* The DFS-RouteModule was extended with a configuration to prevent from finding routes to SafetyTracks and through Locks
+* BridgeControlSystems are now shown on the map
+* TemporaryShuntingAreaDepartureTracks are now shown on the map
+* TemporaryShuntingAreaDepartureTracks can now be generated with the DepartureTrackDesignModule
+* OverheadLineSectionsBreaks can be added via the VEx
+* WarningInstallations can be added with the correct set of devices (Imx 15.0.0 >)
+* A new mode for COLL was added, some components will be locked when this mode is active
+
+**Updated Features**
+* The Recent-File-List will now show were the recently opened file is located
+* Some textual improvements were made in the LevelCrossingAnnouncement-Module/PlatformZone-Module
+* A minor bugfix for switching Snapshots was implemented
+* Ertms-Packets are now shown in the same way as in the T&P-Module when opening it as a Sub-Object (e.g. Level2ExitTransitions)
+* CBG-DepartureTracks can now be projected to a specific Balise instead of only a Section-Divider or other SupervisedLocation
+* A bugfix for calculating the Length of Packet-41 was implemented
+* LineTrackAssets can now be designed with a given length via the DesignNewObjects-Module
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.2.1.6
 **Added Features**
