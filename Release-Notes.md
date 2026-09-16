@@ -113,6 +113,7 @@
 * A bugfix in the DesignNewObjects-Flow was implemented for SpeedChangeMarkers so that NC_DIFF can be filled correctly
 * Improvements for the peformance of the RoundingModule were implemented
 * A change was implemented so that ReflectorPost and other child elements will no longer have the Puic as name of the Object
+* Configuration was added to the DFS-Module whether to include Non-Settable-Routes in FindRouteToGivenMeasures 
 
 **Removed Features**
 * The VEx from the DesignNewObjects-Flow was removed
