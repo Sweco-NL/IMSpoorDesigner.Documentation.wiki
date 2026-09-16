@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.8**|In development, Not Released|No Expected Release Date|
+|**3.2.1.9**|In development, Not Released|No Expected Release Date|
+|**3.2.1.8**|Candidate version - Not Released|Pre-Release on 16-09-2026|
 |**3.2.1.7**|Candidate version - Not Released|Pre-Release on 02-09-2026|
 |**3.2.1.6**|Released|Released on 19-08-2026|
 |**3.2.1.5**|Candidate version - Not Released|Pre-Release on 16-07-2026|
@@ -92,6 +93,29 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.8
+**Added Features**
+* A new first version of the module for Platform-Zones for Warning-Installations was added
+* The DFS-Module was extended with a 'UseStrict' configuration for finding objects at the exact same location as the start- or end-object
+* OpenLineTracks will be shown on the Geographical map from now on
+* MultiLineTrackAssets can now be added via the TAF
+* A description of the requirements for generating FunctionalRoutes was added to the GitHub-Wiki and can be accessed via the application
+* SpeedRestrictedAreas and TunnelRegimeAreas can now be added via the TAF
+* TC-Marker can be added via the TAF and the DesignNewObjects-Flow
+
+**Updated Features**
+* Some feedback was implemented for the Platform-Zones Module based on the recent COLL of ENL
+* A peformance issue was solved in the TreeViewManager when opening larger projects
+* A bugfix was implemented in the DepartureTrack-Module to prevent from invalid Departure-Tracks at locations were SectionDivider and SupervisedLocation are equal
+* Bugfixes in the TAF were implemented based L2ExitSignals can be configured without any errors
+* The functionality to display custom-names in the TreeView was restored
+* A bugfix in the DesignNewObjects-Flow was implemented for SpeedChangeMarkers so that NC_DIFF can be filled correctly
+* Improvements for the peformance of the RoundingModule were implemented
+* A change was implemented so that ReflectorPost and other child elements will no longer have the Puic as name of the Object
+
+**Removed Features**
+* The VEx from the DesignNewObjects-Flow was removed
 
 ### Version 3.2.1.7
 **Added Features**
