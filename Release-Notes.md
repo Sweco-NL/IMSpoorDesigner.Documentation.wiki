@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.9**|In development, Not Released|No Expected Release Date|
+|**3.2.1.10**|In development, Not Released|No Expected Release Date|
+|**3.2.1.9**|Candidate version - Not Released|Pre-Release on 30-09-2026|
 |**3.2.1.8**|Candidate version - Not Released|Pre-Release on 16-09-2026|
 |**3.2.1.7**|Candidate version - Not Released|Pre-Release on 02-09-2026|
 |**3.2.1.6**|Released|Released on 19-08-2026|
@@ -93,6 +94,32 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.9
+**Added Features**
+* Sorting options were added in the VEx for Ref-Lists
+* The Manifest is now editable so that the NID_C and NID_RBC can be added by a Designer
+* The VEx will now show Display-Names in the Ref-Lists so that this is the same name as shown in the TreeView
+* The TreeView will now show when a name in the TreeView is generated and does not corronspondent with the actual object name
+* LxMidSectionControls will be shown on the map from now on (when present)
+* ATP-Type can be created under a Signal, therefore the VEx was extended with a new type for lists of Enum-Values
+* New logic for removing objects and releated objects was implemented in the VEx so that also only the reference can be removed
+* The TAF will show a warning when it is not able to create a kind of object
+* TrackFragments can now be generated for OpenLineTracks
+* New logic was added to the VEx in order to handle IsSpecified properties 
+
+**Updated Features**
+* The Referencing-Objects functionallity was adjusted in the VEx based on Feedback from Modelstation where not all references were found. Especially in Ref-Lists
+* When opening an object with more than 20 referenced objects the VEx will load these in chunks to prevent from long loading times
+* Various peformance improvements were made in the VEx (e.g. Caching from BaseObjectWrappers)
+* Bugfixes were implemented in the DesignNewObject module for placing BaliseGroups on a different RailConnection as the Reference-Object
+* Bugfixes were implemented in the DesignNewObject module for updating measures of TrackAssets
+* A Bugfix for the Reference-Direction-Visualisation was implemented based on Modelstation feedback
+* Performance upgrades were implemented for the RoundingModule
+* TC-Markers can now be generated without retrieving errors
+  
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.2.1.8
 **Added Features**
