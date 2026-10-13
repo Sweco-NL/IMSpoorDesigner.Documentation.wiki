@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.1.10**|In development, Not Released|No Expected Release Date|
+|**3.2.2.0**|In development, Not Released|No Expected Release Date|
+|**3.2.1.10**|Candidate version - Not Released|Pre-Release on 30-09-2026|
 |**3.2.1.9**|Candidate version - Not Released|Pre-Release on 30-09-2026|
 |**3.2.1.8**|Candidate version - Not Released|Pre-Release on 16-09-2026|
 |**3.2.1.7**|Candidate version - Not Released|Pre-Release on 02-09-2026|
@@ -94,6 +95,31 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.1.10
+**Added Features**
+* Child elements of FlankProtectionConfiguration-Objects can now be generated with the TAF
+* A new visualisation for Gradient-Markers was added in the same way as the SSP is shown on the map
+* Joints and AxleCounterDetectionPoint which have FoulingJunctionReferences will now be shown with the correct icon on the map
+* The T&P-Module will no automatically update the M_COUNT and Index values of Telegrams and Packets
+
+**Updated Features**
+* Bugfix for the Composed-Names of SignalAspectRelations, showing in the correct order (Previous > Current)
+* Bugfix vor Packet-ViewModels (Packet-80, Packet-27 etc.) where the Q_SCALE parameter was missing in the header
+* Composed-Names will no longer be overwritten by VEx-actions
+* The Call-out for objects on the map will no longer show-up when a map selection is active
+* CSS-Entry- and ExitMarkers will be visible on the map again
+* Telegram.Packets.Items will now also trigger the ViewModel-View behaviour in the VEx
+* Bugfixes for the SSP-visualisation were implemented
+* The calculation of the driving-times for the Platform-Zones-Module/Announcement-Module was adjusted based on COLL-feedback
+* Minor textual adjustments were made in the Platform-Zone-Module
+* The icon for Sign with type RS300/RS3001 was adjusted to the OBE-standards
+* 
+
+**Removed Features**
+* The legacy Property-Grid and related ViewModels were removed since they are no longer used 
+* The Edit-Mode for Project-Meta-Data was removed since the data can no longer be adjusted by the IB and the module was not working anymore
+
 
 ### Version 3.2.1.9
 **Added Features**
