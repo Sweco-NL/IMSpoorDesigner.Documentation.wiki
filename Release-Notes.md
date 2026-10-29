@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.2.0**|In development, Not Released|No Expected Release Date|
+|**3.2.2.1**|In development, Not Released|No Expected Release Date|
+|**3.2.2.0**|Candidate version - Not Released|Pre-Release on 02-11-2026|
 |**3.2.1.10**|Candidate version - Not Released|Pre-Release on 14-10-2026|
 |**3.2.1.9**|Candidate version - Not Released|Pre-Release on 30-09-2026|
 |**3.2.1.8**|Candidate version - Not Released|Pre-Release on 16-09-2026|
@@ -95,6 +96,25 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.2.2.0
+**Added Features**
+* First test-version of the COLL-Mode in the IMSpoorDesigner was added in this version with the first functional-features
+* Telegram-Lengths are now visible in the T&P-Module
+* A new way of displaying Lists of Points was added to the VEx based on develop-request
+* Schema-Areas can now be added to the IMX-Extensions and be used for scoped operations (e.b. TableDesigner valiations)
+
+**Updated Features**
+* Bugfixes were implemented for the Comparisson-Mode regarding the Map and TreeView visualization
+* Mapview Callout was improved and rebuild based on user feedback
+* Bugfixes for the T&P-Module were added for when trying to copy an existing Packet or Telegram
+* The ErtmsLevelCrossing-Module can now work with decimal values when drawing/designing child-objects
+* Small bugfixes were implemented for the green-map-highlight functionality
+* Bugfixes for locating Reflector-Posts were implemented
+
+**Removed Features**
+* No features were removed in this version
+
 
 ### Version 3.2.1.10
 **Added Features**
