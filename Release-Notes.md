@@ -97,9 +97,11 @@
 
 ## Release Details
 
+<!-- * First test-version of the COLL-Mode in the IMSpoorDesigner was added in this version with the first functional-features -->
+
 ### Version 3.2.2.0
 **Added Features**
-* First test-version of the COLL-Mode in the IMSpoorDesigner was added in this version with the first functional-features
+
 * Telegram-Lengths are now visible in the T&P-Module
 * A new way of displaying Lists of Points was added to the VEx based on develop-request
 * Schema-Areas can now be added to the IMX-Extensions and be used for scoped operations (e.b. TableDesigner valiations)
