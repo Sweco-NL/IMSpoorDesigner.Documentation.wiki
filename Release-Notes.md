@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.2.2.1**|In development, Not Released|No Expected Release Date|
+|**3.3.3.1**|In development, Not Released|No Expected Release Date|
+|**3.3.3.0**|Released as Hotfix|Released on 10-11-2026|
 |**3.2.2.0**|Candidate version - Not Released|Pre-Release on 02-11-2026|
 |**3.2.1.10**|Candidate version - Not Released|Pre-Release on 14-10-2026|
 |**3.2.1.9**|Candidate version - Not Released|Pre-Release on 30-09-2026|
@@ -98,6 +99,20 @@
 ## Release Details
 
 <!-- * First test-version of the COLL-Mode in the IMSpoorDesigner was added in this version with the first functional-features -->
+### Version 3.3.3.0
+**Added Features**
+* The new way of showing the ProRail "LuchtFoto's" was added
+* A visualisation for LongeRangeApproach was added
+* Imx 19.0.0 was added to the IMSpoorDesigner
+
+**Updated Features**
+* A bugfix was implemented for losing the Map-Layers when switching between snapshots
+* Map-Layers will be cached from now on to improve performance
+* TreeView-Profile-Funcationality was improved and minor bugs were fixed
+
+**Removed Features**
+* The old Map-Service-Structure for ProRail "LuchtFoto's" was removed
+
 
 ### Version 3.2.2.0
 **Added Features**
