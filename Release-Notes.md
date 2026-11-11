@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.3.3.1**|In development, Not Released|No Expected Release Date|
+|**3.3.3.2**|In development, Not Released|No Expected Release Date|
+|**3.3.3.1**|Candidate version - Not Released|Pre-Release on 11-11-2026|
 |**3.3.3.0**|Released as Hotfix|Released on 10-11-2026|
 |**3.2.2.0**|Candidate version - Not Released|Pre-Release on 02-11-2026|
 |**3.2.1.10**|Candidate version - Not Released|Pre-Release on 14-10-2026|
@@ -98,11 +99,28 @@
 
 ## Release Details
 
-<!-- * First test-version of the COLL-Mode in the IMSpoorDesigner was added in this version with the first functional-features -->
+### Version 3.3.3.1
+**Added Features**
+* First test-version of the COLL-Mode in the IMSpoorDesigner was added in this version with the first functional-features 
+* The new LongRangeApproach was added to the Design-Modules
+* Announcements can be filled in via a new Path-Module in the Design-Modules
+* A (round) offset can be projected around each PointTrackAsset to check location presission
+
+**Updated Features**
+* A bugfix was implemented for NID_MN in Packet-45
+* A change in the VEx was implemented for handling optional string-attributes
+* The Analysis-Ribbon was re-ordered
+* A bugfix was implemented for a small issue with scoping in the TableDesigner
+* A bugfix was implemented for the ShowRailConnectionReference module to not chrash when RailConnectionInfo is invalid or duplicatie
+
+**Removed Features**
+* No features were removed in this version
+
+
 ### Version 3.3.3.0
 **Added Features**
 * The new way of showing the ProRail "LuchtFoto's" was added
-* A visualisation for LongeRangeApproach was added
+* A visualisation for LongRangeApproach was added
 * Imx 19.0.0 was added to the IMSpoorDesigner
 
 **Updated Features**
