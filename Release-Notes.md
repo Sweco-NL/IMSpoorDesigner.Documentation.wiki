@@ -3,9 +3,10 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.3.3.2**|In development, Not Released|No Expected Release Date|
-|**3.3.3.1**|Candidate version - Not Released|Pre-Release on 11-11-2026|
-|**3.3.3.0**|Released as Hotfix|Released on 10-11-2026|
+|**3.3.0.3**|In development, Not Released|No Expected Release Date|
+|**3.3.0.2**|Candidate version - Not Released|Pre-Release on 25-11-2026|
+|**3.3.0.1**|Candidate version - Not Released|Pre-Release on 11-11-2026|
+|**3.3.0.0**|Released as Hotfix|Released on 10-11-2026|
 |**3.2.2.0**|Candidate version - Not Released|Pre-Release on 02-11-2026|
 |**3.2.1.10**|Candidate version - Not Released|Pre-Release on 14-10-2026|
 |**3.2.1.9**|Candidate version - Not Released|Pre-Release on 30-09-2026|
@@ -99,7 +100,28 @@
 
 ## Release Details
 
-### Version 3.3.3.1
+### Version 3.3.0.2
+**Added Features**
+* A rule was added to validate the PositionInGroup of Balises in a BaliseGroup based on their Direction and AtMeasure (IMX-RuleSet)
+* TemporaryShuntingReleases can now be created via the TAF
+* From now on, it is possible to attach a Sign or other PointTrackAsset to multiple RailConnections via DesignNewObjects
+* The VEx will show ToolTips when in MultiEdit-Mode to show the meaning of the status-buttons
+
+**Updated Features**
+* The LongeRangeApproach-Module was extended with textual exmplenation of which object are required
+* "Whole-Scope" was replaced by "All" in the Scoping module
+* Search-Direction is no longer part of the PathFinder-Module for Announcements
+* Referencing-Objects in the VEx recieved multiple improvements to handle objects with many referencing-objects in a better way
+* All Map-Icons were rescaled in order to make them have the correct origin-point (Needed for Buffers)
+* Various improvements for the COLL-Mode were implemented
+* Packet-3 will be shown in the correct way from now on
+
+**Removed Features**
+* The old logic/module for finding Objects-Along-Route was removed due to the fact that it was no longer usable
+* The old logic for generating a Speed-Profile was removed due to the fact that it was no longer usable
+
+
+### Version 3.3.0.1
 **Added Features**
 * First test-version of the COLL-Mode in the IMSpoorDesigner was added in this version with the first functional-features 
 * The new LongRangeApproach was added to the Design-Modules
@@ -117,7 +139,7 @@
 * No features were removed in this version
 
 
-### Version 3.3.3.0
+### Version 3.3.0.0
 **Added Features**
 * The new way of showing the ProRail "LuchtFoto's" was added
 * A visualisation for LongRangeApproach was added
