@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.3.0.3**|In development, Not Released|No Expected Release Date|
+|**3.3.0.4**|In development, Not Released|No Expected Release Date|
+|**3.3.0.3**|Candidate version - Not Released|Pre-Release on 10-12-2026|
 |**3.3.0.2**|Candidate version - Not Released|Pre-Release on 25-11-2026|
 |**3.3.0.1**|Candidate version - Not Released|Pre-Release on 11-11-2026|
 |**3.3.0.0**|Released as Hotfix|Released on 10-11-2026|
@@ -99,6 +100,26 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.3.0.3
+**Added Features**
+* An icon was added for in the DesignNewObjects-Module when designing TSA's
+* The new 19.0.0 structure for ERMTS-Packets was impelemented accros the entire application
+* The selection behaviour was adjusted in the TreeView in order to select multiple child elements under differtent parent objects
+* DangerPoints can now be added and adjusted via the DesignNewObjects-Module
+* A new selection-mode was added to the application (Polygon and Bounding-Box)
+
+**Updated Features**
+* Various improvements for Selection-Sync were implemented across the entire application
+* Various improvements were made for the SignalAspectRelation viewer which now shows all SARs on the map
+* A bug was fixed for Visualisations which were deactivated when clicking the map which was not inteted
+* A bug was fixed in the ErtmsLevelCrossing-Module in the reaction for selection-changes
+* A bug was solved in the VEx to prevent from deselection-events when adjusting ERTMS-Variables
+* Various updates for the COLL-Mode were implemented sush as chat-history and media references
+
+**Removed Features**
+* No features were removed in this version
+
 
 ### Version 3.3.0.2
 **Added Features**
