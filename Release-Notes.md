@@ -116,6 +116,7 @@
 * A bug was fixed in the ErtmsLevelCrossing-Module in the reaction for selection-changes
 * A bug was solved in the VEx to prevent from deselection-events when adjusting ERTMS-Variables
 * Various updates for the COLL-Mode were implemented sush as chat-history and media references
+* A bug was fixed related to moving WarningInstallations via the Design-New-Objects-Module
 
 **Removed Features**
 * No features were removed in this version
