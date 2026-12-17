@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.3.0.4**|In development, Not Released|No Expected Release Date|
+|**3.3.0.5**|In development, Not Released|No Expected Release Date|
+|**3.3.0.4**|Candidate version - Not Released|Pre-Release on 17-12-2026|
 |**3.3.0.3**|Candidate version - Not Released|Pre-Release on 10-12-2026|
 |**3.3.0.2**|Candidate version - Not Released|Pre-Release on 25-11-2026|
 |**3.3.0.1**|Candidate version - Not Released|Pre-Release on 11-11-2026|
@@ -100,6 +101,24 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.3.0.4
+**Added Features**
+* AtbEgSections will be shown on the map from now on
+* SectionBreakForcedPoints will now be shown on the map and can be created via the TAF
+* Lantern-Safes have their own icon on the map from now on
+* AxleCounterEthernetConverter can now be created via the VEx
+* The new structure for NationalValueSets above IMX 19.0.0 is now supported in the model
+* A new function to open a Ref object directly from the VEx was added (Right click on a Ref or Refs attribute > Open in VEx)
+
+**Updated Features**
+* Feedback on the Referencing-Objects was implemented: The list will be sorted by Degree by default and the Show-Next-20-button was removed
+* A bug was solved with the Analysis-Views vanishing while clicking on the map
+* A fix was implemented in the VEx to prevent the optional-input field from missing when using Multi-Select (e.g. AcknoledgementTimer)
+* Various improvement were implemented in the COLL-Mode > Closed-Status 7 Closed-By
+
+**Removed Features**
+* No features were removed in this version
 
 ### Version 3.3.0.3
 **Added Features**
