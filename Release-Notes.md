@@ -3,7 +3,8 @@
 
 |Version|Release Status|Release Date|
 |---|---|---|
-|**3.3.0.5**|In development, Not Released|No Expected Release Date|
+|**3.3.0.6**|In development, Not Released|No Expected Release Date|
+|**3.3.0.5**|Hotfix version - Not Released|Pre-Release on 17-12-2026|
 |**3.3.0.4**|Candidate version - Not Released|Pre-Release on 17-12-2026|
 |**3.3.0.3**|Candidate version - Not Released|Pre-Release on 10-12-2026|
 |**3.3.0.2**|Candidate version - Not Released|Pre-Release on 25-11-2026|
@@ -101,6 +102,17 @@
 |**1.1.0.1**|Released|Released on 16-12-2021|
 
 ## Release Details
+
+### Version 3.3.0.5
+**Added Features**
+* No features were added in this version 
+
+**Updated Features**
+* Fixed a bug in the LinesOfSight-Module for a Coll-project on short-term
+
+**Removed Features**
+* No features were removed in this version
+
 
 ### Version 3.3.0.4
 **Added Features**
